@@ -1,1 +1,5 @@
-[Video: VStar Development with GitHub and Eclipse](https://www.youtube.com/watch?v=bxBR8X_mSHg&feature=youtu.be)
+## Introduction
+VStar has been made possible by the work of many people. This page provides information regarding how to contribute to VStar's development.
+
+## VStar Development with GitHub and Eclipse
+This [video](https://www.youtube.com/watch?v=bxBR8X_mSHg&feature=youtu.be) demonstrates the use of GitHub, git, branches and Eclipse to contribute to VStar's code base.
