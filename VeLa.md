@@ -43,9 +43,11 @@ This Boolean expression defines an observation filter in which:
 or
 * the band is Visual and the observer code is BDJB (the lead VStar developer)
 
-Load eta Aquilae with a JD range of `2457529.5-365.25*5` to `2458259.5` and try this filter via `View -> VeLa Filter...`
+Load eta Aquilae with a JD range of `2457529.5-365.25*5` to `2458259.5` and try this filter via `VeLa Filter...` in the `View` menu.
 
 #### Model function
+Applying *DCDFT with Period Range*  to the eta Aql filtered observations above with a period range of 1 to 10 and a resolution of 0.01 will yield a period search top hit of 7.18.
+
 This function defines a Fourier model obtained from a fundamental frequency of ~0.1393 (a period of 7.18) and two harmonics:  
 ~~~
 f(t:real) : real {
@@ -55,10 +57,6 @@ f(t:real) : real {
   +0.0370884 * cos(2*PI*0.4178273*(t-2457506))-0.0013007 * sin(2*PI*0.4178273*(t-2457506))
 }
 ~~~
-Applying *DCDFT with Period Range*  to the eta Aql filtered observations above with a period range of 1 to 10 and a resolution of 0.01 will yield a period search top hit of 7.18.
-
-In the future, modelling and period analysis plugins will be created to make use of such functions. 
-
 ## Running VeLa Code
 VeLa code can be entered into a dialog (`Tools -> VeLa`) to test it before use in one of the contexts outlined above, e.g.
 
