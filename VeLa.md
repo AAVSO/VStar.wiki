@@ -9,16 +9,16 @@ VeLa (**V**Star **e**xpression **La**nguage) is a general purpose programming la
 
 VeLa is a simple functional language with:
 * integer, real, string, boolean, list, function types
-* variables that take on the type of the value to which they are first bound via the binding (assignment) operator: <-
-* named constants via the **is** operator (e.g. π is 3.1415926)
+* variables that take on the type of the value to which they are first bound via the `<-` binding (assignment) operator (e.g. `n <- 1`)
+* named constants via the **is** operator (e.g. `π is 3.1415926`)
 * case insensitive, Unicode keyword, variable, and function names
 * statically typed, recursive, higher order, named or anonymous functions that may be overloaded by parameter type
-* selection (when) and iteration (while)
-* numeric operators: +, -, *, /, ^
-* string operators: +, in
+* selection (`when`) and iteration (`while`)
+* numeric operators: + - * / ^
+* string operators: + `in`
 * logical operators: not, and, or
-* relational operators: =, <>, >, <, >=, <=, =~
-* list operators: in
+* relational operators: = <> > < >= <= =~
+* list operators: `in`
 * regular expressions (Java syntax) for use with =~ (approximately equal) operator
 * intrinsic functions (see below)
 
