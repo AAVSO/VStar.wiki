@@ -47,7 +47,7 @@ Load eta Aquilae with a JD range of `2457529.5-365.25*5` to `2458259.5` and try 
 
 A VeLa observation filter has access to the properties of the currently loaded observations, such as time/JD, magnitude, observer code, band, and any properties peculiar to a particular observation source.
 
-These expressions may also be used in the Observation List to restrict the set of observations and create selection filters.
+These expressions may also be used in the Observation List to restrict the set of observations, create selection filters, and exclude observations.
 
 #### Model function
 Applying *DCDFT with Period Range*  to the eta Aql filtered observations above with a period range of 1 to 10 and a resolution of 0.01 will yield a period search top hit of 7.18.
