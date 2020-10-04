@@ -49,6 +49,8 @@ A VeLa observation filter has access to the properties of the currently loaded o
 
 These expressions may also be used in the Observation List to restrict the set of observations, create selection filters, and exclude observations.
 
+In addition, observation source dialogs allow a VeLa expression to be used to filter observations as they are loaded, rather than afterwards.
+
 #### Model function
 Applying *DCDFT with Period Range*  to the eta Aql filtered observations above with a period range of 1 to 10 and a resolution of 0.01 will yield a period search top hit of 7.18.
 
@@ -61,6 +63,11 @@ f(t:real) : real {
   +0.0370884 * cos(2*PI*0.4178273*(t-2457506))-0.0013007 * sin(2*PI*0.4178273*(t-2457506))
 }
 ~~~
+
+#### Other Plugins
+
+The VeLa observation transformation plugin requires a function to be defined to determine what transformation apply to each observation.
+
 ## Running VeLa Code
 VeLa code can be entered into a dialog (`Tools -> VeLa`) to test it before use in one of the contexts outlined above, e.g.
 
