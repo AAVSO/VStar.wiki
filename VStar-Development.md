@@ -1,6 +1,12 @@
 ## Introduction
 VStar has been made possible by the work of numerous people. This page provides information about how to contribute to VStar's development.
 
+## Java
+VStar is written in the Java programming language. Java 8 or higher are required.
+
+## Apache Ant
+The [Apache Ant tool](https://ant.apache.org) is used to build and package VStar from the command line.
+
 ## VStar Development with GitHub and Eclipse
 This 15 minute video demonstrates the use of GitHub, git, branches and Eclipse to contribute to VStar's code base:
 
