@@ -9,8 +9,8 @@ This 15 minute video demonstrates the use of GitHub, git, branches and Eclipse t
 ## Eclipse Settings
 Any Eclipse IDE for Java Developers version from the last few years should be fine. Version 2020-03 (4.15.0) or higher is recommended. In addition, the ANTLR 4 SDK must be installed
 
-<a href="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20plugins.png"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20plugins.png" height="98" width="138"/></a>
+<a href="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20plugins.png"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20plugins.png" height="294" width="414"/></a>
 
 and configured with the settings shown:
 
-<a href="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png" height="150" width="207"/></a>
+<a href="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png" height="450" width="621"/></a>
