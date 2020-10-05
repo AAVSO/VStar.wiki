@@ -1,5 +1,14 @@
 ## Introduction
-VStar has been made possible by the work of many people. This page provides information regarding how to contribute to VStar's development.
+VStar has been made possible by the work of numerous people. This page provides information regarding how to contribute to VStar's development.
+
+## Eclipse Settings
+Any Eclipse IDE for Java Developers version from the last few years should be fine. Version 2020-03 (4.15.0) or higher is recommended. In addition, the ANTLR 4 SDK must be installed
+
+![](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20plugins.png)
+
+and configured with the settings shown:
+
+![](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png)
 
 ## VStar Development with GitHub and Eclipse
 This 15 minute video demonstrates the use of GitHub, git, branches and Eclipse to contribute to VStar's code base:
