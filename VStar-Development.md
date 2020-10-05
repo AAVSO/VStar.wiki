@@ -1,5 +1,5 @@
 ## Introduction
-VStar has been made possible by the work of numerous people. This page provides information regarding how to contribute to VStar's development.
+VStar has been made possible by the work of numerous people. This page provides information about how to contribute to VStar's development.
 
 ## VStar Development with GitHub and Eclipse
 This 15 minute video demonstrates the use of GitHub, git, branches and Eclipse to contribute to VStar's code base:
