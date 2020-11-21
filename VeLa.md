@@ -23,7 +23,7 @@ VeLa is a simple functional language with:
 * intrinsic functions (see below)
 
 ## Grammar
-Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) specification (PDF).
+Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
 
 ## Examples
 #### Numeric expression
