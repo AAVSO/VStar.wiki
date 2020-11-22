@@ -20,3 +20,13 @@ Any Eclipse IDE for Java Developers version from the last few years should be fi
 and configured with the settings shown below:
 
 <a href="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png" height="300" width="414"/></a>
+
+## GitHub Project
+
+The VStar GitHub project shows the state (To Do, In Progress, Done) of tasks:
+
+<a href="https://github.com/AAVSO/VStar/projects/1"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/VStar%20Project.png"/></a>
+
+To enable this project linkage, and a simpler transition to Done, the project and pull requests must be linked to each issue:
+
+<a href="https://github.com/AAVSO/VStar/issues/80"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/Linking%20Project%20and%20PR.png"/></a>
