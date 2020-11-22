@@ -29,4 +29,4 @@ The VStar GitHub project shows the state (To Do, In Progress, Done) of tasks:
 
 To enable this project linkage, and a simpler transition to Done, the project and pull requests must be linked to each issue:
 
-<a href="https://github.com/AAVSO/VStar/issues/80"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/Linking%20Project%20and%20PR.png"/></a>
+<a href="https://github.com/AAVSO/VStar/issues/80"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/Linking%20Project%20and%20PR.png" height="268" width="325"/></a>
