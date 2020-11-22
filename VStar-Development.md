@@ -21,6 +21,9 @@ and configured with the settings shown below:
 
 <a href="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/eclipse%20ANTLR%204%20settings.png" height="300" width="414"/></a>
 
+## Adding Issue Number to Git Comments
+A GitHub issue number can be added to a git commit comment by prefixing the comment text with `#N:` where N is the issue number, as in this example: `git -m commit "#80: fixed the broken widget". This provides better provenance for the issue and how it relates to commits by updating the issue with the commit comment and a link to the code change.
+
 ## GitHub Project
 
 The VStar GitHub project shows the state (To Do, In Progress, Done) of tasks:
