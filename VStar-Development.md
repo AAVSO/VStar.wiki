@@ -7,6 +7,38 @@ VStar is written in the Java programming language. Java 8 or higher is required.
 ## Apache Ant
 The [Apache Ant tool](https://ant.apache.org) is used to build and package VStar from the command line.
 
+## Cloning the VStar Git Repository
+One way to obtain the VStar git repository in order to build it or in preparation for development is to open a shell or Terminal (Mac) with git installed (e.g. [git bash](https://gitforwindows.org) under Windows) and issue the following commands:
+* Create and/or change to a git `working_copy` directory. Where you put this is up to you. A good location is under your user or home directory, possibly within another directory such as `Projects`, e.g. `/Users/david/Projects`:
+~~~
+mkdir working_copy
+cd working_copy
+~~~
+* Clone the repository:
+~~~
+git clone https://github.com/AAVSO/VStar.git
+cd VStar
+~~~
+However, before you do this, read the next section.
+
+## SSH Key for Git
+Especially when using git from the command-line, it is desirable not to have to enter a password each time a remote repository command is issued, e.g. `git pull` or `git push`. In order to accomplish this, create a `ssh` key and add it to GitHub.
+
+So, before cloning the repository in the step above, issue the following commands:
+~~~
+ssh key-gen -t rsa
+~~~
+and hit enter to accept the default `ssh` location: . When asked to enter a passphrase, just hit enter (empty) twice. Now reveal:
+~~~
+cat /Users/david/.ssh/id_rsa.pub
+~~~
+Copy the multi-line public ssh key that is shown in output:
+~~~
+ssh-rsa ...
+~~~
+Navigate to https://github.com/AAVSO/VStar and then to your account settings:
+![GitHub Settings](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/github_settings.png) then select `SSH and GPG Keys` and paste the public key you copied after clicking the `New SSH Key` button.
+
 ## VStar Development with GitHub and Eclipse
 This 15 minute video demonstrates the use of GitHub, git, branches and Eclipse to contribute to VStar's code base:
 
@@ -25,7 +57,6 @@ and configured with the settings shown below:
 A GitHub issue number can be added to a git commit comment by prefixing the comment text with `#N:` where N is the issue number, as in this example: `git -m commit "#80: fixed the broken widget". This provides better provenance for the issue and how it relates to commits by updating the issue with the commit comment and a link to the code change.
 
 ## GitHub Project
-
 The VStar GitHub project shows the state (To Do, In Progress, Done) of tasks:
 
 <a href="https://github.com/AAVSO/VStar/projects/1"><img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/VStar%20Project.png"/></a>
