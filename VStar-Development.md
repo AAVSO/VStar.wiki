@@ -65,7 +65,7 @@ Copy the multi-line public ssh key that is shown in output:
 ssh-rsa ...
 ~~~
 Navigate to https://github.com/AAVSO/VStar and then to your account settings:<br/>
-<img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/github_settings.png" width="90" height="221"/>
+<img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/github_settings.png" width="180" height="442"/>
 
 Next select `SSH and GPG Keys` and paste the public key you copied after clicking the `New SSH Key` button.
 
