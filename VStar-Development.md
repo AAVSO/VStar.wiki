@@ -54,7 +54,9 @@ So, before cloning the repository in the step above, issue the following command
 ~~~
 ssh key-gen -t rsa
 ~~~
-and hit enter to accept the default `ssh` location: . When asked to enter a passphrase, just hit enter (empty) twice. Now reveal:
+and hit enter to accept the default `ssh` location.
+
+When asked to enter a passphrase, just hit enter (empty) twice. Now reveal:
 ~~~
 cat /Users/david/.ssh/id_rsa.pub
 ~~~
@@ -62,7 +64,7 @@ Copy the multi-line public ssh key that is shown in output:
 ~~~
 ssh-rsa ...
 ~~~
-Navigate to https://github.com/AAVSO/VStar and then to your account settings:
+Navigate to https://github.com/AAVSO/VStar and then to your account settings:<br/>
 <img src="https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/github_settings.png" width="90" height="221"/>
 
 Next select `SSH and GPG Keys` and paste the public key you copied after clicking the `New SSH Key` button.
