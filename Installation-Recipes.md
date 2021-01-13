@@ -4,7 +4,7 @@
 
 ***
 ## How to install VStar under Windows
-<Insert content of Max's google doc here>
+_Insert content of Max's google doc here_
 
 ## Next recipe
-<Write the content for the next recipe here>
+_Write the content for the next recipe here_
