@@ -10,3 +10,5 @@ With the availability of data from a number of surveys in addition to the [AAVSO
 ***
 ## Period and epoch determination
 
+[Back to top](https://github.com/AAVSO/VStar/wiki/Combining-data-recipes)
+
