@@ -1,4 +1,4 @@
-# 1. Installation of the VStar program and plugins
+# 1. Installation of the VStar program and plug-ins
 * [How to install VStar under Windows](#how-to-install-vstar-under-windows)
 * [Next recipe](#next-recipe)
 
