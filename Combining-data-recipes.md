@@ -1,6 +1,6 @@
 # 2. Combining data from multiple sources in VStar
 
-With the availability of data from a number of surveys in addition to the [AAVSO International Database](https://www.aavso.org/aavso-international-database-aid), VStar's wealth of observation source plug-ins provide a way to load light curves or a variable from many sources at once.  The recipes in this section show how to combine data for analysis.
+With the availability of data from a number of surveys in addition to the [AAVSO International Database](https://www.aavso.org/aavso-international-database-aid), VStar's wealth of observation source plug-ins provide a way to load light curves for a variable from many sources at once.  The recipes in this section show how to combine data for analysis.
 
 * [Period and epoch determination](#period-and-epoch-determination)
 
