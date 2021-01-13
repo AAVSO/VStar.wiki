@@ -7,6 +7,7 @@
 ***
 ## How to install VStar under Windows
 _Insert content of Max's google doc here_
-
+[Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
 ## Next recipe
 _Write the content for the next recipe here_
+[Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
