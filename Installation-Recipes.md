@@ -2,6 +2,8 @@
 * [How to install VStar under Windows](#how-to-install-vstar-under-windows)
 * [Next recipe](#next-recipe)
 
+[Back to table of contents](https://github.com/AAVSO/VStar/wiki/VStar-Recipes)
+
 ***
 ## How to install VStar under Windows
 _Insert content of Max's google doc here_
