@@ -4,6 +4,9 @@ With the availability of data from a number of surveys in addition to the [AAVSO
 
 * [Period and epoch determination](#period-and-epoch-determination)
 
+[Back to table of contents](https://github.com/AAVSO/VStar/wiki/VStar-Recipes)
+
+
 ***
 ## Period and epoch determination
 
