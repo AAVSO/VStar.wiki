@@ -52,7 +52,7 @@ Especially when using git from the command-line, it is desirable not to have to 
 
 So, before cloning the repository in the step above, issue the following commands:
 ~~~
-ssh key-gen -t rsa
+ssh-keygen -t rsa
 ~~~
 and hit enter to accept the default `ssh` location.
 
