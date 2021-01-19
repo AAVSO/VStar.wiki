@@ -58,7 +58,7 @@ and hit enter to accept the default `ssh` location.
 
 When asked to enter a passphrase, just hit enter (empty) twice. Now reveal:
 ~~~
-cat /Users/david/.ssh/id_rsa.pub
+cat ~/.ssh/id_rsa.pub
 ~~~
 Copy the multi-line public ssh key that is shown in output:
 ~~~
