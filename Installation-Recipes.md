@@ -6,7 +6,39 @@
 
 ***
 ## How to install VStar under Windows
-_Insert content of Max's google doc here_
+
+Prerequisites: VStar is a Java-based application. It requires Java Runtime Environment (JRE) version 1.8 or later. You can download JRE installer for free from the official site: https://www.java.com/en/download/
+
+Vstar for Windows is distributed in a form of a ZIP-package (requires manual installation) and as an executable installer. Both packages can be downloaded from the GitHub repository. 
+
+Go to https://github.com/AAVSO/VStar/releases. Select the newest release available. You will see a list of installation packages. For Windows, as mentioned before, two types of packages are available: ZIP-package (**vstar-(version)-win.zip**) and executable installer (also zipped: **VStarWinSetup_(version).zip**).
+
+### Manual installation from ZIP-package
+
+Download **vstar-(version)-win.zip**. Unpack it into the desired location (for example, to the Documents folder or to your home folder). Inside the _vstar_ folder, find the _VStar.exe_ executable file and launch it like any other application.
+You can also create desktop and user menu shortcuts to VStar.exe launching _CreateVStarShortcuts.vbs_ script.
+
+### Using the executable installer
+
+Download and unpack **VStarWinSetup_(version).zip**. Launch unpacked **VStarWinSetup_(version).exe**. In most cases, you can simply follow the installation wizard. In the beginning, the installer checks if JRE is installed (trying to execute _javaw.exe_) and prompts you to download JRE if an attempt to launch _javaw.exe_ fails.
+
+The installer creates a desktop shortcut (labeled “AAVSO VStar”) and VStar program group in the Windows Start menu. This program group contains a shortcut to VStar, a shortcut to _VStar.ini_ (launcher configuration) and “Debug Mode VStar” to diagnose possible startup errors. See also “Troubleshooting memory problems”.
+
+#### Troubleshooting memory problems
+
+Sometimes VStar may not start because of memory allocation errors. If you encountered this, please use the “Debug Mode VStar” shortcut from VStar program group in the Windows Start menu. If you see a message like this:
+
+![Java VM initialization error](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/recipe_install_win.002.png)
+
+please open _VStar.ini_ (using a shortcut from VStar program group) and comment out the “Parameters=” line:
+
+![Java VM initialization error](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/recipe_install_win.001.png)
+
+Save _VStar.ini_ and try to launch VStar again using the “AAVSO VStar” shortcut. If VStar runs normally, you can try to uncomment the “Parameters=” line and decrease the value of -Xmx parameter.
+
+### Plug-ins
+
+The functionality of VStar is extendable with plug-ins. There are plenty of plug-ins available, you can find an instruction on how to use and install plugins here: https://aavso.org/vstar-plugin-library
 
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
 ## Next recipe
