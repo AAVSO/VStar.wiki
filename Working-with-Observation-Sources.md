@@ -64,6 +64,6 @@ Now, the data are displayed as "Unspecified". You can improve the representation
 
 ![ZTF light curve in plain text editor 2](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_010.png)
 
-The directive #FILTER=zg specifies a photometric filter of the data series (actually, a name of the series). As soon as the name of the filter (zg) is unknown to VStar, the next directive (#DEFINESERIES) defines this filter and the color of data marks (see Flexible Text Format plug-in documentation for details). Here is the result:
+The directive #FILTER=zg specifies a photometric filter of the data series (actually, a name of the series). As far as the name of the filter (zg) is unknown to VStar, the next directive (#DEFINESERIES) defines this filter and the color of data marks (see Flexible Text Format plug-in documentation for details). Here is the result:
 
 ![ZTF phase plot 2](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_011.png)
