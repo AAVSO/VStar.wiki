@@ -6,4 +6,64 @@
 
 # Loading ZTF data with Flexible Text Format Plug-in
 
-_the recipe will be here_
+Currently (Jan 2021), VStar does not have a ZTF (https://www.ztf.caltech.edu/) plug-in.
+However, it is possible to load ZTF data using Flexible Text Format plug-in.
+
+To access ZTF light curves, go to https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-scan?submit=Select&projshort=ZTF, select a catalog, and press [SELECT] button:
+
+![ZTF cataloc selection](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_001.png)
+
+Enter object’s coordinates then click [Run Query]:
+
+![ZTF object by coordinates](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_002.png)
+
+Identify the object in the table, select desired filter(s) and click [To Time Series Tool]:
+
+![ZTF table of objects](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_003.png)
+
+Click an object id (oid):
+
+![ZTF list of sources with light curves](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_004.png)
+
+Now, you should see a screen with a data table and a light curve.
+
+![ZTF light curve screen](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_005.png)
+
+Press “Save” button above the data table, then (in the new dialog window) select “Comma-separated values (.csv)” format and press [Save]:
+
+![ZTF save light curve dialog](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_006.png)
+
+By default, a name of the file is too long (like https___irsa_ipac_caltech_edu_cgi-bin_g2p_nph-g2p dataid=oid&projectshort=ztf&ws=_89_c2_7a1d905b264e0450cd88b3b1e8b0_g2p_6674&id=806104400011333.csv) so change it to more convenient, let’s say, “ZTF_zg.csv”.
+Open the file in a plain-text editor (under Windows, Notepad, or, for example, Notepad++) and add the following lines at the top:
+
+`#FIELDS=,,TIME,,MAG,MAGERR`
+
+`#TIME=HJD`
+
+It is also recommended to put the # sign at the beginning of a line with field names to suppress warning while loading data into VStar:
+
+![ZTF light curve in plain text editor](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_007.png)
+
+The first directive (#FIELDS) describes the format of the file (time information is in the 3rd column, magnitude is in the 5th, and uncertainty in the 6th).
+
+The second directive (#TIME=HJD) tells Flexible Text Format plug-in that time values are Heliocentric Julian Dates.
+
+Save the file, launch VStar and open the data file with Flexible Text Format plug-in:
+
+![ZTF light curve in VStar](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_008.png)
+
+The light curve is for a star 2MASS J00101695+5840460. It is a variable of BY type with a period of 2.6891 d:
+
+![ZTF phase plot](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_009.png)
+
+Now, the data are displayed as "Unspecified". You can improve the representation by adding additional directives at the top of the light curve file:
+
+`#FILTER=zg`
+
+`#DEFINESERIES=zg,zg,#00AA00`
+
+![ZTF light curve in plain text editor 2](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_010.png)
+
+The directive #FILTER=zg specifies a photometric filter of the data series (actually, a name of the series). As soon as the name of the filter (zg) is unknown to VStar, the next directive (#DEFINESERIES) defines this filter and the color of data marks (see Flexible Text Format plug-in documentation for details). Here is the result:
+
+![ZTF phase plot 2](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_011.png)
