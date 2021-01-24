@@ -4,9 +4,13 @@
 
 Windows installer is created from the vstar-win.zip package.
 
-The installer is built using Inno Setup https://jrsoftware.org/isinfo.php (currently, Inno Setup 6 is used). So a user must install it before creating the setup.
+The installer is built using Inno Setup https://jrsoftware.org/isinfo.php (currently, Inno Setup 6 is used). So a user must install it before creating the setup. After installation of the Inno Setup, please check the line
 
-To prepare it one should:
+`<property name="InnoSetupCompiler" location="C:/Program Files (x86)/Inno Setup 6/ISCC.exe"/>`
+
+in build-win-installer.xml for the correct ISCC.exe path.
+
+To prepare the executable installer one should:
 
 1. Build Windows VStar package vstar-win.zip:
 
@@ -29,6 +33,8 @@ What the installer does:
 2. It creates desktop and start menu shortcuts to VStar.exe. The VStar.exe is a new Vstar launcher, see below.
 
 3. It sets Java startup options (maximum heap size) in VStar.ini (launcher configuration) and generates an alternative launcher: VStar.bat with the same startup options. Currently, -Xmx parameter (maximum heap size) is set to a half of physical memory available.
+
+4. It also creates an alternative '.bat' launcher in the installation directory: VStar.bat. The VStar.bat makes essentially the same as VStar.exe launcher, the main difference is that it uses console-mode java.exe instead of javaw.exe. This launcher is completely optional.
 
 ## VStar launcher VStar.exe
 
