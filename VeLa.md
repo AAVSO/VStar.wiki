@@ -22,6 +22,8 @@ VeLa is a simple functional language with:
 * regular expressions (Java syntax) for use with =~ (approximately equal) operator
 * intrinsic functions (see below)
 
+VeLa can also be viewed as a domain specific language that tightly integrates with VStar. Many other languages are either too verbose (e.g. Java) or too weakly typed (e.g. JavaScript) for the intended purpose or for the developer's taste.
+
 ## Grammar
 Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
 
@@ -30,6 +32,8 @@ Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/
 Any text entry box in VStar that accepts a numeric value can instead receive a numeric VeLa expression.
 
 Expressions such as `2457529.5-365.25*5` or `today()-365.25*5` could be used as the minimum JD when loading a dataset from AID.
+
+Note that localised real numbers can be used in VeLa, so that if the decimal point in the current locale is a comma, this can be used instead of `.`, e.g. `4,2` vs `4.2`.
 
 #### Observation filter expression
 ~~~
