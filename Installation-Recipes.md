@@ -22,7 +22,16 @@ You can also create desktop and user menu shortcuts to VStar.exe launching _Crea
 
 Download and unpack **VStarWinSetup_(version).zip**. Launch unpacked **VStarWinSetup_(version).exe**. In most cases, you can simply follow the installation wizard. In the beginning, the installer checks if JRE is installed (trying to execute _javaw.exe_) and prompts you to download JRE if an attempt to launch _javaw.exe_ fails.
 
-The installer creates a desktop shortcut (labeled “AAVSO VStar”) and VStar program group in the Windows Start menu. This program group contains a shortcut to VStar, a shortcut to _VStar.ini_ (launcher configuration) and “Debug Mode VStar” to diagnose possible startup errors. See also “Troubleshooting memory problems”.
+Along with the VStar core, the installer writes a default set of JAR plugin files into the 'vstar_plugins' folder located in your home folder. Any existing plugin JAR files will be overwritten.
+If you uncheck the appropriate flag during the installation, the plugins will not be installed. You can always install the most recent versions of the plugins from within VStar, see the documentation.
+
+![Plugin installation](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/recipe_install_win.inst-screenshot002.png)
+
+The installer creates a desktop shortcut (labeled “AAVSO VStar”) and VStar program group in the Windows Start menu. 
+
+![Plugin installation](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/recipe_install_win.003.png)
+
+This program group contains a shortcut to VStar, a shortcut to _VStar.ini_ ("VStar launcher configuration"), and “VStar Debug Mode” to diagnose possible startup errors (see also “Troubleshooting memory problems”). "Restore Default Memory Options" writes JVM memory configuration parameters into _VStar.ini_ that corresponds to the PC's installed memory size.
 
 #### Troubleshooting memory problems
 
