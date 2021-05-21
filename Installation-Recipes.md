@@ -11,7 +11,7 @@ Prerequisites: VStar is a Java-based application. It requires Java Runtime Envir
 
 Vstar for Windows is distributed in a form of a ZIP-package (requires manual installation) and as an executable installer. Both packages can be downloaded from the GitHub repository. 
 
-Go to https://github.com/AAVSO/VStar/releases. Select the newest release available. You will see a list of installation packages. For Windows, as mentioned before, two types of packages are available: ZIP-package (**vstar-(version)-win.zip**) and executable installer (also zipped: **VStarWinSetup_(version).zip**).
+Go to https://github.com/AAVSO/VStar/releases. Select the newest release available. You will see a list of installation packages. For Windows, as mentioned before, two types of packages are available: ZIP-package (**vstar-(version)-win.zip**) and executable installer (also zipped: **VStarWinSetup-(version).zip**).
 
 ### Manual installation from ZIP-package
 
