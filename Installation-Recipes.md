@@ -20,7 +20,7 @@ You can also create desktop and user menu shortcuts to VStar.exe launching _Crea
 
 ### Using the executable installer
 
-Download and unpack **VStarWinSetup_(version).zip**. Launch unpacked **VStarWinSetup_(version).exe**. In most cases, you can simply follow the installation wizard. In the beginning, the installer checks if JRE is installed (trying to execute _javaw.exe_) and prompts you to download JRE if an attempt to launch _javaw.exe_ fails.
+Download and unpack **VStarWinSetup-(version).zip**. Launch unpacked **VStarWinSetup-(version).exe**. In most cases, you can simply follow the installation wizard. In the beginning, the installer checks if JRE is installed (trying to execute _javaw.exe_) and prompts you to download JRE if an attempt to launch _javaw.exe_ fails.
 
 Along with the VStar core, the installer writes a default set of JAR plugin files into the 'vstar_plugins' folder located in your home folder. Any existing plugin JAR files will be overwritten.
 If you uncheck the appropriate flag during the installation, the plugins will not be installed. You can always install the most recent versions of the plugins from within VStar, see the documentation.
