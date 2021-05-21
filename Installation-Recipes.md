@@ -18,11 +18,9 @@ Go to https://github.com/AAVSO/VStar/releases. Select the newest release availab
 Download **vstar-(version)-win.zip**. Unpack it into the desired location (for example, to the Documents folder or to your home folder). Inside the _vstar_ folder, find the _VStar.exe_ executable file and launch it like any other application.
 You can also create desktop and user menu shortcuts to VStar.exe launching _CreateVStarShortcuts.vbs_ script.
 
-It is also recommended to update memory-related parameters in VStar.ini file. You can do it automatically by launching VStar.exe with the //restore parameter from command line:
+It is also recommended to update memory-related parameters in VStar.ini file. You can do it automatically by launching VStar.exe with the //restore parameter from the command line:
 
 `VStar.exe //restore`
-
-See also 'Troubleshooting memory problems'.
 
 ### Using the executable installer
 
