@@ -68,7 +68,7 @@ f(t:real) : real {
 }
 ~~~
 
-#### Other Plugins
+#### VeLa Observation Transformation Plugin
 
 The VeLa observation transformation plugin requires a function to be defined to determine what transformation apply to each observation.
 
@@ -85,6 +85,16 @@ map(fact [1 2 3 4 5 6 7 8 9 10])
 ~~~
 
 ![VeLa dialog](https://sourceforge.net/p/vstar/wiki/VeLa/attachment/VeLa%20dialog.png/thumb)
+
+#### Create a Scatter Plot via Scripting API `scatter` function
+Here is an example of how to use the scatter() API function with VeLa:
+~~~
+x is seq(1.0 1000.0 1.0)
+y is map(function(n:real):real{n^3} x)
+
+scatter("Cubes" "x" "x^3" x y)
+~~~
+After entering this code and clicking Run in the `Tools` -> `VeLa`... dialog, you will see a new Cubes tab with a plot of the cubes of x from 1 to 1000.
 
 ## Intrinsic variable bindings
 #### General
