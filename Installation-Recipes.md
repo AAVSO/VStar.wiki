@@ -53,7 +53,7 @@ Save _VStar.ini_ and try to launch VStar again using the “AAVSO VStar” short
 
 The functionality of VStar is extendable with plug-ins. There are plenty of plug-ins available, you can find an instruction on how to use and install plugins here: https://aavso.org/vstar-plugin-library
 
-Warning! After installation of the new version of VStar, check "Plug-in location base URL" in Preferences. The remote plug-in directory version should be the same as the VStar version. For example, if you use VStar 2.21.3, the URL should point to vstar-plugins-2.21.3.
+Warning! After installing the new version of VStar, check "Plug-in location base URL" in Preferences. The remote plug-in directory version should be the same as the VStar version. For example, if you use VStar 2.21.3, the URL should point to vstar-plugins-2.21.3.
 
 ![Preferences Plug-in URL](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/recipe_install_plugin_001.png)
 
