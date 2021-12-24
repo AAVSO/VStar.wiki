@@ -10,15 +10,19 @@ The installer is built using Inno Setup https://jrsoftware.org/isinfo.php (curre
 
 in build-win-installer.xml for the correct ISCC.exe path.
 
-To prepare the executable installer one should:
+To prepare the executable installer, one should:
 
 1. Build Windows VStar package vstar-win.zip:
 
-`>ant javadoc`
-
 `>ant win`
 
-2. Build the installer itself:
+2. Build plug-ins:
+
+`>cd plugin`
+`>ant aavso`
+`cd ..`
+
+3. Build the installer itself:
 
 `>ant -f build-win-installer.xml`
 
@@ -30,11 +34,13 @@ What the installer does:
 
 1. It checks if Java exists (trying to run javaw.exe). If failed, it prompts the user to download and install JRE. This does not prevent installing the VStar itself.
 
-2. It creates desktop and start menu shortcuts to VStar.exe. The VStar.exe is a new Vstar launcher, see below.
+2. It unpacks VStar core files and plug-isn (in specified) and writes them to the corresponding folders.
 
-3. It sets Java startup options (maximum heap size) in VStar.ini (launcher configuration) and generates an alternative launcher: VStar.bat with the same startup options. Currently, -Xmx parameter (maximum heap size) is set to a half of physical memory available.
+3. It creates desktop and start menu shortcuts to VStar.exe. The VStar.exe is a new Vstar launcher, see below.
 
-4. It also creates an alternative '.bat' launcher in the installation directory: VStar.bat. The VStar.bat makes essentially the same as VStar.exe launcher, the main difference is that it uses console-mode java.exe instead of javaw.exe. This launcher is completely optional.
+4. It sets Java startup options (maximum heap size) in VStar.ini (launcher configuration) and generates an alternative launcher: VStar.bat with the same startup options. Currently, -Xmx parameter (maximum heap size) is set to a half of physical memory available.
+
+5. It also creates an alternative '.bat' launcher in the installation directory: VStar.bat. The VStar.bat does essentially the same as VStar.exe launcher, the main difference is that it uses console-mode java.exe instead of javaw.exe. This launcher is completely optional.
 
 ## VStar launcher VStar.exe
 
