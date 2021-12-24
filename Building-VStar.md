@@ -19,6 +19,7 @@ To prepare the executable installer, one should:
 2. Build plug-ins:
 
 `>cd plugin`
+
 `>ant aavso`
 `cd ..`
 
