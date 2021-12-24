@@ -21,6 +21,7 @@ To prepare the executable installer, one should:
 `>cd plugin`
 
 `>ant aavso`
+
 `cd ..`
 
 3. Build the installer itself:
