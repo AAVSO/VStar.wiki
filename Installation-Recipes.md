@@ -57,7 +57,7 @@ In this example, _JAVA_OPTIONS restricts Java VM memory so it will not use more 
 
 Press Win+R. This will launch the 'Run' applet. Insert the following command line into it and click OK:
 
-`rundll32.exe" sysdm.cpl,EditEnvironmentVariables`
+`rundll32.exe sysdm.cpl,EditEnvironmentVariables`
 
 ![Windows Run applet](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/Run_WinEnvApplet.PNG)
 
