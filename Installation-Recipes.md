@@ -51,17 +51,17 @@ Save _VStar.ini_ and try to launch VStar again using the “AAVSO VStar” short
 
 Sometimes, the system restricts Java VM memory usage via environment variable _JAVA_OPTIONS. You can inspect it running VStar in a debug mode using the “Debug Mode VStar” shortcut from the VStar program group as described above. If _JAVA_OPTIONS environment variable exists, you will see something like this:
 
-![Java VM _VSTAR_OPTIONS](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/VStar_JAVA_OPTIONS.png)
+![Java VM _JAVA_OPTIONS](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/VStar_JAVA_OPTIONS.png)
 
-In this example, _VSTAR_OPTIONS restricts Java VM memory so it will not use more than 1Gb memory regardless of actual available memory size and VStar.ini settings. It is recommended to remove such a limitation:
+In this example, _JAVA_OPTIONS restricts Java VM memory so it will not use more than 1Gb memory regardless of actual available memory size and VStar.ini settings. It is recommended to remove such a limitation:
 
 Press Win+R. This will launch the 'Run' applet. Insert the following command line into it and click OK:
 
 `rundll32.exe" sysdm.cpl,EditEnvironmentVariables`
 
-![Java VM _VSTAR_OPTIONS](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/Run_WinEnvApplet.PNG)
+![Windows Run applet](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/Run_WinEnvApplet.PNG)
 
-This will launch Windows Environment Variables applet. Find _VSTAR_OPTIONS variable and edit or delete it. The system must be restarted to activate changes.
+This will launch Windows Environment Variables applet. Find _JAVA_OPTIONS variable and edit or delete it. The system must be restarted to activate changes.
 
 ### Plug-ins
 
