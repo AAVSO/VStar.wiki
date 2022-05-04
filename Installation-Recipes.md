@@ -61,7 +61,7 @@ Press Win+R. This will launch the 'Run' applet. Insert the following command lin
 
 ![Java VM _VSTAR_OPTIONS](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/Run_WinEnvApplet.PNG)
 
-This will launch Windows Environment Variables applet. Find _VSTAR_OPTIONS variable and edit or delete it.
+This will launch Windows Environment Variables applet. Find _VSTAR_OPTIONS variable and edit or delete it. The system must be restarted to activate changes.
 
 ### Plug-ins
 
