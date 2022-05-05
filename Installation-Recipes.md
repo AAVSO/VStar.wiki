@@ -37,7 +37,7 @@ The installer creates a desktop shortcut (labeled “AAVSO VStar”) and VStar p
 
 This program group contains a shortcut to VStar, a shortcut to _VStar.ini_ ("VStar launcher configuration"), and “VStar Debug Mode” to diagnose possible startup errors (see also “Troubleshooting memory problems”). "Restore Default Memory Options" writes JVM memory configuration parameters into _VStar.ini_ that corresponds to the PC's installed memory size.
 
-#### Troubleshooting memory problems
+### Troubleshooting memory problems
 
 Sometimes VStar may not start because of memory allocation errors. If you encountered this, please use the “Debug Mode VStar” shortcut from VStar program group in the Windows Start menu. If you see a message like this:
 
