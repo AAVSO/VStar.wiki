@@ -63,7 +63,7 @@ Press Win+R. This will launch the 'Run' applet. Insert the following command lin
 
 This will launch Windows Environment Variables applet. Find _JAVA_OPTIONS variable and edit or delete it. The system must be restarted to activate changes.
 
-### Plug-ins
+## Plug-ins
 
 The functionality of VStar is extendable with plug-ins. There are plenty of plug-ins available, you can find an instruction on how to use and install plugins here: https://aavso.org/vstar-plugin-library
 
