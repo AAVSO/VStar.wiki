@@ -2,7 +2,7 @@
 * [How to install VStar under Windows](#how-to-install-vstar-under-windows)
 * [How to install VStar under Mac OS X](#how-to-install-vstar-under-mac-os-x)
 * [How to install VStar under Linux or other environments in which a bash shell can be used](#how-to-install-vstar-under-linux-or-other-environments-in-which-a-bash-shell-can-be-used)
-* [Command-line options](##command-line-options)
+* [Command-line options](#command-line-options)
 * [Plug-ins](#plug-ins)
 
 [Back to table of contents](https://github.com/AAVSO/VStar/wiki/VStar-Recipes)
@@ -66,6 +66,8 @@ Press Win+R. This will launch the 'Run' applet. Insert the following command lin
 
 This will launch Windows Environment Variables applet. Find _JAVA_OPTIONS variable and edit or delete it. The system must be restarted to activate changes.
 
+[Back to table of contents](https://github.com/AAVSO/VStar/wiki/VStar-Recipes)
+
 ## How to install VStar under Mac OS X
 Open `vstar-mac.dmg` and copy the VStar application to a location of your choice, along with the `Extras` folder if desired.  
 
@@ -77,7 +79,9 @@ Double-click the `VStar` launcher application to run VStar or run the `VStar.sh`
 Extract `vstar-bash.zip` to a location of your choice.
 
 Run the `VStar.sh` shell script from the command-line: `./VStar.sh`
+
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
+
 ## Command-line options
 Each section above provides instructions regarding how to run VStar from the command-line (`VStar.exe` or `VStar.sh`).
 
@@ -99,7 +103,9 @@ Typing `./VStar.sh --default-look-and-feel` will run VStar with the default Java
 Typing `./VStar.sh --noplugins` in a bash shell will run VStar with no plug-ins loaded.
 
 A script can be run when VStar starts by typing `./VStar.sh --script path` where `path` is the relative or absolute path to a script file. See the VStar user manual for more about scripting VStar.
+
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
+
 ## Plug-ins
 
 The functionality of VStar is extendable with plug-ins. There are plenty of plug-ins available, you can find an instruction on how to use and install plugins here: https://aavso.org/vstar-plugin-library
@@ -107,4 +113,5 @@ The functionality of VStar is extendable with plug-ins. There are plenty of plug
 Warning! After installing the new version of VStar, check "Plug-in location base URL" in Preferences. The remote plug-in directory version should be the same as the VStar version. For example, if you use VStar 2.21.3, the URL should point to vstar-plugins-2.21.3.
 
 ![Preferences Plug-in URL](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/recipe_install_plugin_001.png)
+
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
