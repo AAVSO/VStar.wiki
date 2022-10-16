@@ -1,9 +1,9 @@
-# 1. Installation of the VStar program and plug-ins
+# Installing and running VStar and plug-ins
 * [How to install VStar under Windows](#how-to-install-vstar-under-windows)
 * [How to install VStar under Mac OS X](#how-to-install-vstar-under-mac-os-x)
 * [How to install VStar under Linux or other environments in which a bash shell can be used](#how-to-install-vstar-under-linux-or-other-environments-in-which-a-bash-shell-can-be-used)
 * [Command-line options](#command-line-options)
-* [Plugins](#plugins)
+* [Plug-ins](#plug-ins)
 
 [Back to table of contents](https://github.com/AAVSO/VStar/wiki/VStar-Recipes)
 
@@ -108,13 +108,13 @@ Further, another Windows specific command-line option (`//restore`) is also desc
 
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
 
-## Plugins
+## Plug-ins
 
-The functionality of VStar is extendable with plug-ins. There are plenty of plug-ins available, you can find an instruction on how to use and install plugins here: https://aavso.org/vstar-plugin-library
+The functionality of VStar is extendable with plug-ins. There are plenty of plug-ins available, you can find an instruction on how to use and install plug-ins here: https://aavso.org/vstar-plugin-library
 
 Warning! After installing the new version of VStar, check "Plug-in location base URL" in Preferences. The remote plug-in directory version should be the same as the VStar version. For example, if you use VStar 2.21.3, the URL should point to vstar-plugins-2.21.3.
 
-It is also possible to install plugins from a local zip file. See the VStar user manual for details.
+It is also possible to install plug-ins from a local zip file. See the VStar user manual for details.
 
 ![Preferences Plug-in URL](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/recipe_install_plugin_001.png)
 
