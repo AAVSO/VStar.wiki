@@ -104,6 +104,8 @@ Typing `./VStar.sh --noplugins` in a bash shell will run VStar with no plug-ins 
 
 A script can be run when VStar starts by typing `./VStar.sh --script path` where `path` is the relative or absolute path to a script file. See the VStar user manual for more about scripting VStar.
 
+A Windows specific command-line option (`//restore`) is also described in the [How to install VStar under Windows](#how-to-install-vstar-under-windows) section.
+
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
 
 ## Plug-ins
