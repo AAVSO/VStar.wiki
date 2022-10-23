@@ -71,7 +71,7 @@ This will launch Windows Environment Variables applet. Find _JAVA_OPTIONS variab
 ## How to install VStar under Mac OS X
 Open `vstar-mac.dmg` and copy the VStar application to a location of your choice, along with the `Extras` folder if desired.  
 
-Double-click the `VStar` launcher application to run VStar or run the `VStar.sh` shell script from a Terminal window: `./VStar.sh`
+Double-click the `VStar` launcher application to run VStar.
 
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
 
