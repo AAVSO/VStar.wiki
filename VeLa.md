@@ -70,7 +70,7 @@ f(t:real) : real {
 
 #### VeLa Observation Transformation Plugin
 
-The VeLa observation transformation plugin requires a function to be defined to determine what transformation apply to each observation.
+The VeLa observation transformation plugin requires a function to be defined to determine what transformation to apply to each observation.
 
 #### Create a Scatter Plot via Scripting API `scatter` function
 Here is an example of how to use the `scatter` API function with VeLa:
