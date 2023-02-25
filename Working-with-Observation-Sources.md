@@ -2,6 +2,8 @@
 
 * [Loading ZTF data with Flexible Text Format Plug-in](#loading-ztf-data-with-flexible-text-format-plug-in)
 
+* [Accessing Gaia DR3 epoch photometry](#accessing-gaia-dr3-epoch-photometry)
+
 ***
 
 # Loading ZTF data with Flexible Text Format Plug-in
@@ -67,3 +69,50 @@ Now, the data are displayed as "Unspecified". You can improve the representation
 The directive #FILTER=zg specifies a photometric filter of the data series (actually, a name of the series). As far as the name of the filter (zg) is unknown to VStar, the next directive (#DEFINESERIES) defines this filter and the color of data marks (see Flexible Text Format plug-in documentation for details). Here is the result:
 
 ![ZTF phase plot 2](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/ztf_via_flex_text_plugin_011.png)
+
+# Accessing Gaia DR3 epoch photometry
+
+With the Gaia Data Release 3, an extensive light curves database (epoch photometry) became available. 
+Currently, VStar does not have a plug-in to access the Gaia DR3 epoch photometry directly. Yet it is possible with several extra steps with the help of a Python script.
+
+Note: You have to have Python installed. The Python script used in this recipe can be downloaded from here: https://github.com/AAVSO/VStar/blob/master/script/GaiaDR3.py . The author tested the script against Python 3.9.13.
+
+The steps:
+
+0) Find the Gaia DR3 identifier (source ID) for the object of interest (i.e., via https://vizier.cds.unistra.fr/viz-bin/VizieR ). For example, for RR Lyr, it is **2125982599343482624**.
+
+1) Go to https://gaia.aip.de/query/
+
+2) Enter a query specifying the source ID of the target:
+
+```
+select * from gaiadr3.epoch_photometry
+where source_id = 2125982599343482624
+```
+![Gaia DR3 photometry query](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_001.png)
+
+3) After submitting the query, wait until the execution is complete (it takes a few seconds or less). Check if there is a result on the [Results Table] tab:
+
+![Check for the result](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_002.png)
+
+Then go to the [Download] tab and download the result as 'Comma separated Values':
+
+![Download the query result](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_003.png)
+
+Save it as `GaiaDR3.csv` in the directory where the `GaiaDR3.py` script is placed.
+
+4) Run the Python script `GaiaDR3.py`. The data in the VStar Flexible Table Format should be in the resulting `GaiaDR3.txt` file:
+
+![Photometry file](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_004.png)
+
+5) Now you can open the file in VStar via the Flexible Text Format plug-in:
+
+![VStar Open File dialog](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_005.png)
+
+Here is a phase plot of the data:
+
+![VStar Open File dialog](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_006.png)
+
+
+
+
