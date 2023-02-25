@@ -89,15 +89,15 @@ The steps:
 select * from gaiadr3.epoch_photometry
 where source_id = 2125982599343482624
 ```
-![Gaia DR3 photometry query](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_001.png)
+<kbd>![Gaia DR3 photometry query](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_001.png)</kbd>
 
 3) After submitting the query, wait until the execution is complete (it takes a few seconds or less). Check if there is a result on the [Results Table] tab:
 
-![Check for the result](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_002.png)
+<kbd>![Check for the result](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_002.png)</kbd>
 
 Then go to the [Download] tab and download the result as 'Comma separated Values':
 
-![Download the query result](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_003.png)
+<kbd>![Download the query result](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_003.png)</kbd>
 
 Save it as `GaiaDR3.csv` in the directory where the `GaiaDR3.py` script is placed.
 
@@ -112,7 +112,3 @@ Save it as `GaiaDR3.csv` in the directory where the `GaiaDR3.py` script is place
 Here is a phase plot of the data:
 
 ![VStar Open File dialog](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_006.png)
-
-
-
-
