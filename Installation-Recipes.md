@@ -82,9 +82,7 @@ Run the `VStar.sh` shell script from the command-line: `./VStar.sh`
 
 Since Mac OS X has a Terminal application with bash, `vstar-bash.zip` can also be used on the Mac if so desired. See the next section for one motivation to do so.
 
-<kdb>
 ![Running VStar in MacOS X Terminal application](https://github.com/AAVSO/VStar/blob/340-daily-release-automation-via-actions/doc/wiki/images/MacTerminalVStar.png)
-</kbd>
 
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
 
