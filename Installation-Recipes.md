@@ -120,6 +120,4 @@ Warning! After installing the new version of VStar, check "Plug-in location base
 
 It is also possible to install plug-ins from a local zip file. See the VStar user manual for details.
 
-![Preferences Plug-in URL](https://github.com/AAVSO/VStar/blob/340-daily-release-automation-via-actions/doc/wiki/images/MacTerminalVStar.png)
-
 [Back to top](https://github.com/AAVSO/VStar/wiki/Installation-Recipes)
