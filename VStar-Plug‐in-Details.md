@@ -1,9 +1,10 @@
 # VStar Plug-in Library Context
-
 [See VStar plug-in library](https://www.aavso.org/vstar-plugin-library) page regarding plug-in background and installation.
 
-# Types
+# Current Plug-ins
+Download a [.zip file](https://github.com/AAVSO/VStar/releases/download/2.22.0/vstar-plugins.zip) containing the complete set.
 
+# Types
 ### [Custom Filter](https://github.com/AAVSO/VStar/wiki/Custom-Filter-Plug%E2%80%90ins)
 ### [General Tool](https://github.com/AAVSO/VStar/wiki/General-Tool-Plug%E2%80%90ins)
 ### [Model Creator](https://github.com/AAVSO/VStar/wiki/Model-Creator)
