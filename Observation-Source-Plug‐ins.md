@@ -94,6 +94,16 @@ Date of last revision: 10 April 2020
 
 ***
 
+### Hipparcos file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/HipparcosObservationSource.pdf)
+
+Description: This plugin will allow you to read Hipparcos/Tycho Catalogue Data from a URL of the form http://cdsarc.u-strasbg.fr/viz-bin/nph-Plot/Vgraph/htm?I/239/76343, as constructed to access observational data for the star HIP 76343. It can read the data either as a URL or saved as a local file. The Hipparcos [Variable Stars](https://www.cosmos.esa.int/web/hipparcos/variable-stars) page describes some prototypical stars measured by Hipparcos, together with their HIP numbers. To find the data for a star, construct a URL like the one above replacing “76343” with the HIP number of interest. To find the HIP number for a star, check out the SIMBAD source name resolver. Please note that Hipparcos makes use of the Barycentric Julian Date (BJD).
+
+Author: Paul York
+
+Date of last revision: 4 March 2021
+
+***
+
 ### SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
 
 Description: This plugin will allow you to import FITS file format data from the [SuperWASP](http://www.superwasp.org/) program into VStar.
