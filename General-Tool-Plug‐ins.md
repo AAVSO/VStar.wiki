@@ -11,9 +11,13 @@ Date of last revision: 20 May 2018
 ***
 
 Name: Convert JD to Calendar Date
+
 Type: General Tool
+
 Description: This plugin will give you the calendar date for any JD you type in.
+
 Author: David Benn
+
 Date of last revision: 26 July 2016
 
 ***
