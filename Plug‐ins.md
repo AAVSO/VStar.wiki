@@ -1,4 +1,4 @@
-# VStar Plug-in Library Context
+# VStar Plug-in Library Context and Types
 [See VStar plug-in library](https://www.aavso.org/vstar-plugin-library) page regarding plug-in background and installation.
 
 # Types
