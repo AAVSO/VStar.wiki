@@ -84,6 +84,16 @@ Date of last revision: 27 April 2020
 
 ***
 
+### GAIA DR2 Photometry Format reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/GAIAPluginDoc.pdf)
+
+Description: This plugin allows you to read light curve data for any of the Gaia DR2 stars that were identified by Gaia processing as variable and therefore have photometry available.  Data are accessed directly from the Gaia web service.  The passbands can either be the Gaia red (RP), green (G) and blue (BP) or they can be transformed to V, Rc, Ic.
+
+Author: Cliff Kotnik working with David Benn
+
+Date of last revision: 10 April 2020
+
+***
+
 ### SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
 
 Description: This plugin will allow you to import FITS file format data from the [SuperWASP](http://www.superwasp.org/) program into VStar.
