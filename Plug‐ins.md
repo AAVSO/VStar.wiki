@@ -7,4 +7,5 @@
 ### [Model Creator](https://github.com/AAVSO/VStar/wiki/Model-Creator)
 ### [Observation Source](https://github.com/AAVSO/VStar/wiki/Observation-Source-Plug%E2%80%90ins)
 ### [Observation Tool](https://github.com/AAVSO/VStar/wiki/Observation-Tool-Plug%E2%80%90ins)
+### [Observation Transformation](https://github.com/AAVSO/VStar/wiki/Observation-Transformation)
 ### [Period Analysis](https://github.com/AAVSO/VStar/wiki/Period-Analysis-Plug%E2%80%90ins)
