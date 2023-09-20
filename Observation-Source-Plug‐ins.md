@@ -27,10 +27,31 @@ Date of last revision: 10 April 2020
 ***
 
 Name: ASAS-SN file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS-SN%20Plug-In.pdf)
-Type: Observation Source
+
 Description: This plugin allows you to open text files in the formats of the [All-Sky Automated Survey for Supernovae (ASAS-SN)](http://www.astronomy.ohio-state.edu/asassn/index.shtml). Data files can be generated using the [ASAS-SN Sky Patrol](https://asas-sn.osu.edu/) website or downloaded from the [ASAS-SN Photometry Database](https://asas-sn.osu.edu/photometry) or [ASAS-SN Variable Stars Database](https://asas-sn.osu.edu/variables).
-Sample Data:
+
 Author: David Benn, Cliff Kotnik, Maksym Pyatnytskyy
+
+Date of last revision: 10 April 2020
+
+***
+
+Name: Catalina Sky Survey file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VStar%20Retrieval%20of%20Catalina%20Sky%20Survey%20Data_updated20140602.pdf)
+
+Description: This plugin allows you to open files in the format of the Catalina Sky Survey (http://crts.caltech.edu/index.html). To get a datafile suitable for plotting in VStar, go to the "Object Search" form here: http://nesssi.cacr.caltech.edu/cgi-bin/getcssconedbid_release2.cgi and enter the name of the object. Save the data to a file or copy and paste it into a text file. Then on VStar's menu, select File > New Star from Catalina Sky Survey File...
+
+Author: David Benn, documentation written by Gordon Myers
+
+Date of last revision: 10 April 2020
+
+***
+
+Name: DASCH file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/DASCH%20Plug-In%20for%20VStar.pdf)
+
+Description: This is a VStar observation source plug-in which reads DASCH (Digital Access to a Sky Century @ Harvard) data from an input file in tab-delimited "Starbase table" (.txt) format. See bugs-and-features #439 on SourceForge for VStar. More information is available at http://dasch.rc.fas.harvard.edu/lightcurve.php. To use this plugin, select “New Star from DASCH file …” from the File menu. The initial plot is somewhat distorted along the Y-axis by very large error bars - select Plot Control from the View menu and un-check the “Excluded” box in Visibility of Data.
+
+Author: Paul York
+
 Date of last revision: 10 April 2020
 
 ***
