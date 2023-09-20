@@ -1,5 +1,5 @@
 # VStar Plug-in Library Context
-### [See VStar plug-in library](https://www.aavso.org/vstar-plugin-library) page regarding plug-in background and installation.
+[See VStar plug-in library](https://www.aavso.org/vstar-plugin-library) page regarding plug-in background and installation.
 
 # Types
 ### [Custom Filter](https://github.com/AAVSO/VStar/wiki/Custom-Filter-Plug%E2%80%90ins)
