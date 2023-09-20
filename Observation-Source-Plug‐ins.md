@@ -1,4 +1,4 @@
-Name: AAVSO Upload File (Visual and Extended) Format reader
+### Name: AAVSO Upload File (Visual and Extended) Format reader
 
 Description: This plugin will allow you to open files that are either in the "[AAVSO Extended File Format](https://www.aavso.org/aavso-extended-file-format)" or "[AAVSO Visual File Format](https://www.aavso.org/aavso-visual-file-format)". It is hoped that this will be useful to anyone wishing to view, analyze, or check their own data files. It is also the same format as that exported from [VPHOT](https://www.aavso.org/vphot). Please note that this plugin accepts files with dates given in either JD or HJD.
 
@@ -8,12 +8,12 @@ Date of last revision: April 11, 2020
 
 ***
 
-Name: APASS & AAVSOnet epoch photometry observation source plug-ins
+### Name: APASS & AAVSOnet epoch photometry observation source plug-ins
 [[APASS & AAVSOnet epoch photometry observation source plug-ins](http://www.aavso.org/vstar-members-only-plugins)](http://www.aavso.org/vstar-members-only-plugins) (AAVSO Members-only)
 
 ***
 
-Name: ASAS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS%20Plug-In.pdf)
+### Name: ASAS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS%20Plug-In.pdf)
 
 Description: This plugin allows you to open text files in the format of the [All Sky Automated Survey (ASAS)](http://www.astrouw.edu.pl/asas/?page=main). Data files can be downloaded from the ASAS website or by using the AAVSO's VSX in the following manner:
 1.   Search for a star, then click on its name to get details.
@@ -26,7 +26,7 @@ Date of last revision: 10 April 2020
 
 ***
 
-Name: ASAS-SN file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS-SN%20Plug-In.pdf)
+### Name: ASAS-SN file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS-SN%20Plug-In.pdf)
 
 Description: This plugin allows you to open text files in the formats of the [All-Sky Automated Survey for Supernovae (ASAS-SN)](http://www.astronomy.ohio-state.edu/asassn/index.shtml). Data files can be generated using the [ASAS-SN Sky Patrol](https://asas-sn.osu.edu/) website or downloaded from the [ASAS-SN Photometry Database](https://asas-sn.osu.edu/photometry) or [ASAS-SN Variable Stars Database](https://asas-sn.osu.edu/variables).
 
@@ -36,29 +36,7 @@ Date of last revision: 10 April 2020
 
 ***
 
-Name: Catalina Sky Survey file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VStar%20Retrieval%20of%20Catalina%20Sky%20Survey%20Data_updated20140602.pdf)
-
-Description: This plugin allows you to open files in the format of the Catalina Sky Survey (http://crts.caltech.edu/index.html). To get a datafile suitable for plotting in VStar, go to the "Object Search" form here: http://nesssi.cacr.caltech.edu/cgi-bin/getcssconedbid_release2.cgi and enter the name of the object. Save the data to a file or copy and paste it into a text file. Then on VStar's menu, select File > New Star from Catalina Sky Survey File...
-
-Author: David Benn, documentation written by Gordon Myers
-
-Date of last revision: 10 April 2020
-
-***
-
-Name: DASCH file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/DASCH%20Plug-In%20for%20VStar.pdf)
-
-Description: This is a VStar observation source plug-in which reads DASCH (Digital Access to a Sky Century @ Harvard) data from an input file in tab-delimited "Starbase table" (.txt) format. See bugs-and-features #439 on SourceForge for VStar. More information is available at http://dasch.rc.fas.harvard.edu/lightcurve.php. To use this plugin, select “New Star from DASCH file …” from the File menu. The initial plot is somewhat distorted along the Y-axis by very large error bars - select Plot Control from the View menu and un-check the “Excluded” box in Visibility of Data.
-
-Author: Paul York
-
-Date of last revision: 10 April 2020
-
-***
-
-Name: B-V series creator
-
-Type: Observation Source
+### Name: B-V series creator
 
 Description: This plugin can be used to add a B-V plot to any lightcurve containing Johnson B and V observations. It will look for B and V observations that are within a certain interval of time apart (you can specify the tolerance) then add a datapoint with the B-V value as a new series. You can then treat it like any other series or band in VStar.
 
@@ -75,7 +53,38 @@ Date of last revision: 7 May 2020
 
 ***
 
-Name: SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
+### Name: Catalina Sky Survey file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VStar%20Retrieval%20of%20Catalina%20Sky%20Survey%20Data_updated20140602.pdf)
+
+Description: This plugin allows you to open files in the format of the Catalina Sky Survey (http://crts.caltech.edu/index.html). To get a datafile suitable for plotting in VStar, go to the "Object Search" form here: http://nesssi.cacr.caltech.edu/cgi-bin/getcssconedbid_release2.cgi and enter the name of the object. Save the data to a file or copy and paste it into a text file. Then on VStar's menu, select File > New Star from Catalina Sky Survey File...
+
+Author: David Benn, documentation written by Gordon Myers
+
+Date of last revision: 10 April 2020
+
+***
+
+### Name: DASCH file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/DASCH%20Plug-In%20for%20VStar.pdf)
+
+Description: This is a VStar observation source plug-in which reads DASCH (Digital Access to a Sky Century @ Harvard) data from an input file in tab-delimited "Starbase table" (.txt) format. See bugs-and-features #439 on SourceForge for VStar. More information is available at http://dasch.rc.fas.harvard.edu/lightcurve.php. To use this plugin, select “New Star from DASCH file …” from the File menu. The initial plot is somewhat distorted along the Y-axis by very large error bars - select Plot Control from the View menu and un-check the “Excluded” box in Visibility of Data.
+
+Author: Paul York
+
+Date of last revision: 10 April 2020
+
+***
+
+### Name: Flexible Text File Format Reader - [Documentation]
+(https://github.com/AAVSO/VStar/blob/master/plugin/doc/FlexibleTextFileFormat%20Plug-In.pdf)
+
+Description: VStar​ supports loading data from plain text files which can be prepared manually. There are two kinds of such “standard” plain text files: simple format containing very basic information and AAVSO download format having many columns with very detailed information about observations. To fill a gap between the two formats, the plugin was created to read files having a format that extends the “simple” text file format.
+
+Author: Maksym Pyatnytskyy
+
+Date of last revision: 27 April 2020
+
+***
+
+### Name: SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
 
 Description: This plugin will allow you to import FITS file format data from the [SuperWASP](http://www.superwasp.org/) program into VStar.
 
