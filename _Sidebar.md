@@ -1,1 +1,1 @@
-**[VStar Plug-in Details](https://github.com/AAVSO/VStar/wiki/Plug%E2%80%90ins)**
+**[VStar Plug-in Details](https://github.com/AAVSO/VStar/wiki/VStar-Plug%E2%80%90in-Details)**
