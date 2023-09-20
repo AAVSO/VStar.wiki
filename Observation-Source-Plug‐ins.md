@@ -115,13 +115,24 @@ Date of last revision: 23 April 2020
 
 ***
 
-TESS QLP FITS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/QLP_FITS_PlugIn.pdf)
+### TESS QLP FITS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/QLP_FITS_PlugIn.pdf)
 
 Description: The QLP FITS plugin reads data from FITS files prepared by the QLP team from TESS Full-Frame Images ([https://archive.stsci.edu/](https://archive.stsci.edu/hlsp/qlp)).
 
 Author: Maksym Pyatnytskyy
 
 Date of last revision: 21 May 2021
+
+***
+
+### LightKurve FITS file reader - [Documentation](https://www.aavso.org/sites/default/files/vstar-plugins/vstar-plugins-docs/Lightkurve_FITS_observation_source.pdf)
+
+Description: This plugin uses the [LightKurve python library,](https://docs.lightkurve.org/) to allow upload of a FITS file in the format of NASA's Kepler and TESS data.
+Sample Data: [XZ_Cyg_S15_lightkurve.fits](https://www.aavso.org/sites/default/files/vstar-plugins/sample_data/XZ_Cyg_S15_lightkurve.fits)
+
+Author: Maksym Pyatnytskyy
+
+Date of last revision: 26 October 2020
 
 ***
 
