@@ -6,3 +6,4 @@
 ### [General Tool](https://github.com/AAVSO/VStar/wiki/General-Tool-Plug%E2%80%90ins)
 ### [Model Creator](https://github.com/AAVSO/VStar/wiki/Model-Creator)
 ### [Observation Source](https://github.com/AAVSO/VStar/wiki/Observation-Source-Plug%E2%80%90ins)
+### [Observation Tool](https://github.com/AAVSO/VStar/wiki/Observation-Tool-Plug%E2%80%90ins)
