@@ -104,6 +104,17 @@ Date of last revision: 4 March 2021
 
 ***
 
+### Kepler/TESS FITS file v2.2 observation source - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/INSTRUCTIONS%20FOR%20USING%20THE%20KEPLER%20FITS%20v2.2%20FILE%20VStar%20PLUG%20IN.pdf)
+
+Description: This plugin will allow you to import Kepler, K2, and TESS FITS file format (Version 2.0) data from the [NASA MAST Portal](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html) into VStar.
+Notes: To use this plug-in you must also download [tamfits.jar](https://www.aavso.org/files/vstar-plugins/tamfits.jar) (131K) and place it in your vstar_plugin_libs folder in your home directory. The code was developed using the Topcat FITS library. For an example on how to download and use Kepler, K2, and TESS data in VStar see the documentation.
+
+Author: David Benn working with Doug Welch. Documentation written by Brad Walter, Cliff Kotnik, and Maksym Pyatnytskyy.
+
+Date of last revision: 23 April 2020
+
+***
+
 ### SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
 
 Description: This plugin will allow you to import FITS file format data from the [SuperWASP](http://www.superwasp.org/) program into VStar.
