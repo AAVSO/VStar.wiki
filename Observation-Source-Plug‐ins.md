@@ -136,6 +136,16 @@ Date of last revision: 26 October 2020
 
 ***
 
+### NSVS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/NSVS%20Plug%20In.pdf)
+
+Description: This plugin will enable you load data you can download from the Northern Sky Variability Study (NSVS) - http://skydot.lanl.gov/nsvs/nsvs.php
+
+Author: David Benn. Documentation written by Barbara Harris.
+
+Date of last revision: 10 April 2020
+
+***
+
 ### SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
 
 Description: This plugin will allow you to import FITS file format data from the [SuperWASP](http://www.superwasp.org/) program into VStar.
