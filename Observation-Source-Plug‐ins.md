@@ -26,6 +26,34 @@ Date of last revision: 10 April 2020
 
 ***
 
+Name: ASAS-SN file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS-SN%20Plug-In.pdf)
+Type: Observation Source
+Description: This plugin allows you to open text files in the formats of the [All-Sky Automated Survey for Supernovae (ASAS-SN)](http://www.astronomy.ohio-state.edu/asassn/index.shtml). Data files can be generated using the [ASAS-SN Sky Patrol](https://asas-sn.osu.edu/) website or downloaded from the [ASAS-SN Photometry Database](https://asas-sn.osu.edu/photometry) or [ASAS-SN Variable Stars Database](https://asas-sn.osu.edu/variables).
+Sample Data:
+Author: David Benn, Cliff Kotnik, Maksym Pyatnytskyy
+Date of last revision: 10 April 2020
+
+***
+
+Name: B-V series creator
+
+Type: Observation Source
+
+Description: This plugin can be used to add a B-V plot to any lightcurve containing Johnson B and V observations. It will look for B and V observations that are within a certain interval of time apart (you can specify the tolerance) then add a datapoint with the B-V value as a new series. You can then treat it like any other series or band in VStar.
+
+To use this plugin:
+
+1. Open the "Plug-in Manager" in the "Tool" menu and install the "B-V series creator". Close VStar and re-open it again in order for the plugin to take effect.
+1. Request data on your favorite star with good Johnson B and V data
+1. Click on the "File" then "Create B-V series..." menu items
+1. Specify a suitable "tolerance" - anything between 0.1 and 1.0 days
+
+Author: David Benn (with inspiration, motivation, and testing help from Robert Jenkins)
+
+Date of last revision: 7 May 2020
+
+***
+
 Name: SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
 
 Description: This plugin will allow you to import FITS file format data from the [SuperWASP](http://www.superwasp.org/) program into VStar.
