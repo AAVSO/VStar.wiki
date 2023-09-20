@@ -1,6 +1,4 @@
-Name: Filter for list of Observers
-
-Type: Custom Filter
+### Filter for list of Observers
 
 Description: A filter tool plugin that will allow the user to enter a group of observer codes so that they can be highlighted. Ideal for showing the contributed observations from a particular club or group of people.
 
