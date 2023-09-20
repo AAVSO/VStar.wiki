@@ -115,6 +115,16 @@ Date of last revision: 23 April 2020
 
 ***
 
+TESS QLP FITS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/QLP_FITS_PlugIn.pdf)
+
+Description: The QLP FITS plugin reads data from FITS files prepared by the QLP team from TESS Full-Frame Images ([https://archive.stsci.edu/](https://archive.stsci.edu/hlsp/qlp)).
+
+Author: Maksym Pyatnytskyy
+
+Date of last revision: 21 May 2021
+
+***
+
 ### SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
 
 Description: This plugin will allow you to import FITS file format data from the [SuperWASP](http://www.superwasp.org/) program into VStar.
