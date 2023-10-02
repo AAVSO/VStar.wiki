@@ -173,6 +173,7 @@ f(t : real) : real {
   sin(toradians(t)) + random()/5
 }
 ~~~
+but see the full [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VeLa%20Model%20Source%20Plug-In.pdf) for more details.
 
 Author: Maksym Pyatnytskyy
 
