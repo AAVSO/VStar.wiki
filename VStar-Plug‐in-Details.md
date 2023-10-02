@@ -2,7 +2,7 @@
 [See VStar plug-in library](https://www.aavso.org/vstar-plugin-library) page regarding plug-in background and installation.
 
 # Current Plug-ins
-Download a [.zip file](https://github.com/AAVSO/VStar/releases/download/2.22.0/vstar-plugins.zip) containing the current complete set.
+Download a [.zip file](https://github.com/AAVSO/VStar/releases/download/2.23.0/vstar-plugins.zip) containing the current complete set.
 
 # Types
 ### [Custom Filter](https://github.com/AAVSO/VStar/wiki/Custom-Filter-Plug%E2%80%90ins)
