@@ -178,3 +178,13 @@ but see the full [documentation](https://github.com/AAVSO/VStar/blob/master/plug
 Author: Maksym Pyatnytskyy
 
 Date of last revision: 9 May 2022
+
+***
+
+### ZTF - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ZTFPluginDoc.pdf)
+
+Description: This plugin allows you to retrieve light curve data from the online ZTF database. The details of the ZTF project can be found here: https://www.ztf.caltech.edu/.
+
+Author: Maksym Pyatnytskyy
+
+Date of last revision: 12 March 2023
