@@ -162,7 +162,7 @@ Date of last revision: 21 May 2021
 
 ### VeLa Model Source - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VeLa%20Model%20Source%20Plug-In.pdf)
 
-Description: This plugin will allow you to create a continuous plot of data given a VeLa model function, e.g. resulting from a VStar polynomial or Fourier model.
+Description: This plugin will allow you to create a light curve plot given a VeLa model function, e.g. resulting from a VStar polynomial or Fourier model. The VeLa function is expected to have the signature: `f(t : real) : real`.
 
 Notes: To try this, enter MinimiumJD: 0, MaximumJD: 360, and Points: 180 with the following function:
 ~~~
