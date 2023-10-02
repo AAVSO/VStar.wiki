@@ -166,8 +166,8 @@ Description: This plugin will allow you to create a continuous plot of data give
 
 Notes: To try this, enter MinimiumJD: 0, MaximumJD: 360, and Points: 180 with the following function:
 ~~~
-f(t:real) : real {
-  sin(toradians(t))
+f(t : real) : real {
+  sin(toradians(t)) + random()/5
 }
 ~~~
 
