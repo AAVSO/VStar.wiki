@@ -164,7 +164,12 @@ Date of last revision: 21 May 2021
 
 Description: This plugin will allow you to create a continuous plot of data given a VeLa model function, e.g. resulting from a VStar polynomial or Fourier model.
 
-Notes: 
+Notes: To try this, enter MinimiumJD: 0, MaximumJD: 360, and Points: 180 with the following function:
+~~~
+f(t:real) : real {
+  sin(toradians(t))
+}
+~~~
 
 Author: Maksym Pyatnytskyy
 
