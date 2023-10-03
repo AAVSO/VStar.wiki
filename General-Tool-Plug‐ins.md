@@ -14,11 +14,11 @@ Name: Convert JD to Calendar Date
 
 Type: General Tool
 
-Description: This plugin will give you the calendar date for any JD you type in.
+Description: This plugin will give you the calendar date for any JD you type in and vice versa.
 
-Author: David Benn
+Author: David Benn, Maksym Pyatnytskyy
 
-Date of last revision: 26 July 2016
+Date of last revision: 20 Dec 2021
 
 ***
 
@@ -28,6 +28,6 @@ Type: General Tool
 
 Description: The Heliocentric JD (HJD) converter plugin allows observations in previously loaded non-Heliocentric datasets to be selected for conversion to HJD. ​NOTE: The HJD conversion currently assumes JD only and does not convert BJD observations into HJD data
 
-Author: David Benn with input from Cliff Kotnik
+Author: David Benn with input from Cliff Kotnik, Maksym Pyatnytskyy
 
-Date of last revision: 7 May 2020
+Date of last revision: 24 Apr 2023
