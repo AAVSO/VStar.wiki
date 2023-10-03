@@ -10,6 +10,6 @@ Date of last revision: 2 May 2017
 
 Description: This is a helper filter for the "Heliocentric JD Converter" tool. It highlights the observations with "ordinary" (geocentric) Julian Dates that can be transformed into HJD.
 
-Date of last revision: 29 Sep 2021 
-
 Author: Maksym Pyatnytskyy
+
+Date of last revision: 29 Sep 2021
