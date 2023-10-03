@@ -2,9 +2,9 @@
 
 Description: For each band in the loaded dataset, this plug-in shows mean values for time and magnitude along with standard deviation for magnitude.
 
-Author: David Benn
+Author: David Benn, Maksym Pyatnytskyy
 
-Date of last revision: 20 May 2018
+Date of last revision: 09 Jun 2021
 
 ***
 
@@ -45,4 +45,4 @@ Description: This plugin will allow you to extract information about a variable 
 
 Author: Maksym Pyatnytskyy
 
-Date of last revision: 21 May 2021
+Date of last revision: 17 Sep 2023
