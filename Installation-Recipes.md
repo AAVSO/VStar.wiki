@@ -73,7 +73,7 @@ Open `vstar-mac.dmg` and copy the VStar application to a location of your choice
 
 Double-click the `VStar` launcher application to run VStar.
 
-You may need to open `VStar` with ctrl-click (hold the `control` key down then click the trackpad/mouse). You will be presented with a dialog that says "“VStar” can’t be opened because Apple cannot check it for malicious software."
+On the first run after download, you may need to open `VStar` with ctrl-click (hold the `control` key down then click the trackpad/mouse). You will be presented with a dialog that says "“VStar” can’t be opened because Apple cannot check it for malicious software."
 
 Select the `Open` button in this dialog and VStar will start. The next time you start `VStar`, simply double-clicking to open should be all that's needed.
 
