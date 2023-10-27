@@ -94,7 +94,7 @@ fact(n : integer) : integer {
 map(fact [1 2 3 4 5 6 7 8 9 10])
 ~~~
 
-![VeLa dialog](https://sourceforge.net/p/vstar/wiki/VeLa/attachment/VeLa%20dialog.png/thumb)
+<img src="https://sourceforge.net/p/vstar/wiki/VeLa/attachment/VeLa%20dialog.png" width="500"/>
 
 ## Intrinsic variable bindings
 #### General
