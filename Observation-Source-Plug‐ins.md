@@ -1,6 +1,6 @@
 # Contents
 * [AAVSO Upload File (Visual and Extended) Format reader](#AAVSO-Upload-File-(Visual-and-Extended)-Format-reader)
-* [ZTF observation reader](#ZTF-observation-reader)
+* [ZTF observation reader](#ztf-observation-reader)
 
 ### AAVSO Upload File (Visual and Extended) Format reader
 
