@@ -1,6 +1,5 @@
-## Contents
-
-[AAVSO Upload File (Visual and Extended) Format reader](#)
+# Contents
+* [AAVSO Upload File (Visual and Extended) Format reader](AAVSO-Upload-File-(Visual-and-Extended)-Format-reader)
 
 ### AAVSO Upload File (Visual and Extended) Format reader
 
