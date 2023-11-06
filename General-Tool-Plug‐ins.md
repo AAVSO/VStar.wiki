@@ -1,4 +1,6 @@
-Name: Compute ANOVA for current plot mode's mean series - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/CurrentModeANOVA.pdf)
+### Name: Compute ANOVA for current plot mode's mean series
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/CurrentModeANOVA.pdf)
 
 Type: General Tool
 
@@ -10,7 +12,7 @@ Date of last revision: 20 May 2018
 
 ***
 
-Name: Convert JD to Calendar Date
+### Name: Convert JD to Calendar Date
 
 Type: General Tool
 
@@ -24,7 +26,9 @@ Date of last revision: 20 Dec 2021
 
 ***
 
-Name: Heliocentric JD Converter - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/HJD%20Converter.pdf)
+### Name: Heliocentric JD Converter
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/HJD%20Converter.pdf)
 
 Type: General Tool
 
