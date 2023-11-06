@@ -14,6 +14,8 @@ Name: Convert JD to Calendar Date
 
 Type: General Tool
 
+![image](https://github.com/AAVSO/VStar/assets/44919945/80b351c9-4f41-4730-ba72-7cf847e4d7f2)
+
 Description: This plugin will give you the calendar date for any JD you type in and vice versa.
 
 Author: David Benn, Maksym Pyatnytskyy
