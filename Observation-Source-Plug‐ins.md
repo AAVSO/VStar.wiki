@@ -13,7 +13,9 @@ Date of last revision: April 11, 2020
 
 ***
 
-### ASAS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS%20Plug-In.pdf)
+### ASAS file reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS%20Plug-In.pdf)
 
 Description: This plugin allows you to open text files in the format of the [All Sky Automated Survey (ASAS)](http://www.astrouw.edu.pl/asas/?page=main). Data files can be downloaded from the ASAS website or by using the AAVSO's VSX in the following manner:
 1.   Search for a star, then click on its name to get details.
@@ -26,7 +28,9 @@ Date of last revision: 10 April 2020
 
 ***
 
-### ASAS-SN file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS-SN%20Plug-In.pdf)
+### ASAS-SN file reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ASAS-SN%20Plug-In.pdf)
 
 Description: This plugin allows you to open text files in the formats of the [All-Sky Automated Survey for Supernovae (ASAS-SN)](http://www.astronomy.ohio-state.edu/asassn/index.shtml). Data files can be generated using the [ASAS-SN Sky Patrol](https://asas-sn.osu.edu/) website or downloaded from the [ASAS-SN Photometry Database](https://asas-sn.osu.edu/photometry) or [ASAS-SN Variable Stars Database](https://asas-sn.osu.edu/variables).
 
@@ -53,7 +57,9 @@ Date of last revision: 7 May 2020
 
 ***
 
-### Catalina Sky Survey file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VStar%20Retrieval%20of%20Catalina%20Sky%20Survey%20Data_updated20140602.pdf)
+### Catalina Sky Survey file reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VStar%20Retrieval%20of%20Catalina%20Sky%20Survey%20Data_updated20140602.pdf)
 
 Description: This plugin allows you to open files in the format of the Catalina Sky Survey (http://crts.caltech.edu/index.html). To get a datafile suitable for plotting in VStar, go to the "Object Search" form here: http://nesssi.cacr.caltech.edu/cgi-bin/getcssconedbid_release2.cgi and enter the name of the object. Save the data to a file or copy and paste it into a text file. Then on VStar's menu, select File > New Star from Catalina Sky Survey File...
 
@@ -63,7 +69,9 @@ Date of last revision: 10 April 2020
 
 ***
 
-### DASCH file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/DASCH%20Plug-In%20for%20VStar.pdf)
+### DASCH file reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/DASCH%20Plug-In%20for%20VStar.pdf)
 
 Description: This is a VStar observation source plug-in which reads DASCH (Digital Access to a Sky Century @ Harvard) data from an input file in tab-delimited "Starbase table" (.txt) format. See bugs-and-features #439 on SourceForge for VStar. More information is available at http://dasch.rc.fas.harvard.edu/lightcurve.php. To use this plugin, select “New Star from DASCH file …” from the File menu. The initial plot is somewhat distorted along the Y-axis by very large error bars - select Plot Control from the View menu and un-check the “Excluded” box in Visibility of Data.
 
@@ -73,8 +81,9 @@ Date of last revision: 10 April 2020
 
 ***
 
-### Flexible Text File Format Reader - [Documentation]
-(https://github.com/AAVSO/VStar/blob/master/plugin/doc/FlexibleTextFileFormat%20Plug-In.pdf)
+### Flexible Text File Format Reader
+
+[Documentation] (https://github.com/AAVSO/VStar/blob/master/plugin/doc/FlexibleTextFileFormat%20Plug-In.pdf)
 
 Description: VStar​ supports loading data from plain text files which can be prepared manually. There are two kinds of such “standard” plain text files: simple format containing very basic information and AAVSO download format having many columns with very detailed information about observations. To fill a gap between the two formats, the plugin was created to read files having a format that extends the “simple” text file format.
 
@@ -84,7 +93,9 @@ Date of last revision: 27 April 2020
 
 ***
 
-### GAIA DR2 Photometry Format reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/GAIAPluginDoc.pdf)
+### GAIA DR2 Photometry Format reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/GAIAPluginDoc.pdf)
 
 Description: This plugin allows you to read light curve data for any of the Gaia DR2 stars that were identified by Gaia processing as variable and therefore have photometry available.  Data are accessed directly from the Gaia web service.  The passbands can either be the Gaia red (RP), green (G) and blue (BP) or they can be transformed to V, Rc, Ic.
 
@@ -94,7 +105,9 @@ Date of last revision: 10 April 2020
 
 ***
 
-### Hipparcos file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/HipparcosObservationSource.pdf)
+### Hipparcos file reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/HipparcosObservationSource.pdf)
 
 Description: This plugin will allow you to read Hipparcos/Tycho Catalogue Data from a URL of the form http://cdsarc.u-strasbg.fr/viz-bin/nph-Plot/Vgraph/htm?I/239/76343, as constructed to access observational data for the star HIP 76343. It can read the data either as a URL or saved as a local file. The Hipparcos [Variable Stars](https://www.cosmos.esa.int/web/hipparcos/variable-stars) page describes some prototypical stars measured by Hipparcos, together with their HIP numbers. To find the data for a star, construct a URL like the one above replacing “76343” with the HIP number of interest. To find the HIP number for a star, check out the SIMBAD source name resolver. Please note that Hipparcos makes use of the Barycentric Julian Date (BJD).
 
@@ -104,7 +117,9 @@ Date of last revision: 4 March 2021
 
 ***
 
-### Kepler/TESS FITS file v2.2 observation source - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/INSTRUCTIONS%20FOR%20USING%20THE%20KEPLER%20FITS%20v2.2%20FILE%20VStar%20PLUG%20IN.pdf)
+### Kepler/TESS FITS file v2.2 observation source
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/INSTRUCTIONS%20FOR%20USING%20THE%20KEPLER%20FITS%20v2.2%20FILE%20VStar%20PLUG%20IN.pdf)
 
 Description: This plugin will allow you to import Kepler, K2, and TESS FITS file format (Version 2.0) data from the [NASA MAST Portal](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html) into VStar.
 Notes: To use this plug-in you must also download [tamfits.jar](https://www.aavso.org/files/vstar-plugins/tamfits.jar) (131K) and place it in your vstar_plugin_libs folder in your home directory. The code was developed using the Topcat FITS library. For an example on how to download and use Kepler, K2, and TESS data in VStar see the documentation.
@@ -115,7 +130,9 @@ Date of last revision: 23 April 2020
 
 ***
 
-### TESS QLP FITS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/QLP_FITS_PlugIn.pdf)
+### TESS QLP FITS file reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/QLP_FITS_PlugIn.pdf)
 
 Description: The QLP FITS plugin reads data from FITS files prepared by the QLP team from TESS Full-Frame Images ([https://archive.stsci.edu/](https://archive.stsci.edu/hlsp/qlp)).
 
@@ -125,7 +142,9 @@ Date of last revision: 21 May 2021
 
 ***
 
-### LightKurve FITS file reader - [Documentation](https://www.aavso.org/sites/default/files/vstar-plugins/vstar-plugins-docs/Lightkurve_FITS_observation_source.pdf)
+### LightKurve FITS file reader
+
+[Documentation](https://www.aavso.org/sites/default/files/vstar-plugins/vstar-plugins-docs/Lightkurve_FITS_observation_source.pdf)
 
 Description: This plugin uses the [LightKurve python library,](https://docs.lightkurve.org/) to allow upload of a FITS file in the format of NASA's Kepler and TESS data.
 Sample Data: [XZ_Cyg_S15_lightkurve.fits](https://www.aavso.org/sites/default/files/vstar-plugins/sample_data/XZ_Cyg_S15_lightkurve.fits)
@@ -136,7 +155,9 @@ Date of last revision: 26 October 2020
 
 ***
 
-### NSVS file reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/NSVS%20Plug%20In.pdf)
+### NSVS file reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/NSVS%20Plug%20In.pdf)
 
 Description: This plugin will enable you load data you can download from the Northern Sky Variability Study (NSVS) - http://skydot.lanl.gov/nsvs/nsvs.php
 
@@ -146,7 +167,9 @@ Date of last revision: 10 April 2020
 
 ***
 
-### SuperWASP file observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
+### SuperWASP file observation reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
 
 Description: This plugin will allow you to import FITS file format data from the [SuperWASP](http://www.superwasp.org/) program into VStar.
 
@@ -160,7 +183,9 @@ Date of last revision: 21 May 2021
 
 ***
 
-### VeLa Model Source - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VeLa%20Model%20Source%20Plug-In.pdf)
+### VeLa Model Source
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VeLa%20Model%20Source%20Plug-In.pdf)
 
 Description: This plugin will allow you to create a light curve plot given a VeLa model function, e.g. resulting from a VStar polynomial or Fourier model. The VeLa function is expected to have the signature:
 ~~~
@@ -181,7 +206,9 @@ Date of last revision: 9 May 2022
 
 ***
 
-### ZTF observation reader - [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ZTFPluginDoc.pdf)
+### ZTF observation reader
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ZTFPluginDoc.pdf)
 
 Description: This plugin allows you to retrieve light curve data from the online ZTF database. The details of the ZTF project can be found here: https://www.ztf.caltech.edu/.
 
