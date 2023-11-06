@@ -1,13 +1,3 @@
-### Convert JD to Calendar Date
-
-Description: This plugin will give you the calendar date for any JD you type in.
-
-![image](https://github.com/AAVSO/VStar/assets/44919945/80b351c9-4f41-4730-ba72-7cf847e4d7f2)
-
-Author: David Benn, Maksym Pyatnytskyy
-
-Date of last revision: 20 Dec 2021
-
 ### Descriptive statistics by series
 
 Description: For each band in the loaded dataset, this plug-in shows mean values for time and magnitude along with standard deviation for magnitude.
