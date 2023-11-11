@@ -8,6 +8,8 @@
 
 # Loading ZTF data with Flexible Text Format Plug-in
 
+[This manual is partially obsolete. You can use the ZTF plug-in](https://github.com/AAVSO/VStar/blob/master/plugin/doc/ZTFPluginDoc.pdf)
+
 Currently (Jan 2021), VStar does not have a ZTF (https://www.ztf.caltech.edu/) plug-in.
 However, it is possible to load ZTF data using Flexible Text Format plug-in.
 
