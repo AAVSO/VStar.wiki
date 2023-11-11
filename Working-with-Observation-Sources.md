@@ -74,6 +74,8 @@ The directive #FILTER=zg specifies a photometric filter of the data series (actu
 
 # Accessing Gaia DR3 epoch photometry
 
+[This manual is partially obsolete. You can use Gaia DR2/DR3 plug-in](https://github.com/AAVSO/VStar/blob/master/plugin/doc/GAIAPluginDoc.pdf)
+
 With the Gaia Data Release 3, an extensive light curves database (epoch photometry) became available. 
 Currently, VStar does not have a plug-in to access the Gaia DR3 epoch photometry directly. Yet it is possible with several extra steps with the help of a Python script.
 
