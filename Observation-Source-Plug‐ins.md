@@ -1,4 +1,10 @@
-### Observation source for AAVSO download and simple formats
+### Load observations from the AAVSO Internation Database
+
+This is an internal plug-in, i.e., a part of the VStar core. See the **Load from File** section of the [VStar User Manual](https://github.com/AAVSO/VStar/blob/master/doc/user_manual/VStarUserManual.pdf).
+
+***
+
+### AAVSO Download and Simple Formats reader
 
 This is an internal plug-in, i.e., a part of the VStar core. See the **Load from File** section of the [VStar User Manual](https://github.com/AAVSO/VStar/blob/master/doc/user_manual/VStarUserManual.pdf).
 
