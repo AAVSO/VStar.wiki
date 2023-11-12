@@ -1,3 +1,7 @@
+### Observation source for AAVSO download and simple formats
+
+This is an internal plug-in, i.e., a part of the VStar core. See the **Load from File** section of the [VStar User Manual](https://github.com/AAVSO/VStar/blob/master/doc/user_manual/VStarUserManual.pdf).
+
 ### AAVSO Upload File (Visual and Extended) Format reader
 
 Description: This plugin will allow you to open files that are either in the "[AAVSO Extended File Format](https://www.aavso.org/aavso-extended-file-format)" or "[AAVSO Visual File Format](https://www.aavso.org/aavso-visual-file-format)". It is hoped that this will be useful to anyone wishing to view, analyze, or check their own data files. It is also the same format as that exported from [VPHOT](https://www.aavso.org/vphot). Please note that this plugin accepts files with dates given in either JD or HJD.
