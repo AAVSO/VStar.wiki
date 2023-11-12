@@ -15,7 +15,7 @@ Date of last revision: April 11, 2020
 ***
 
 ### APASS & AAVSOnet epoch photometry observation source plug-ins
-[See AAVSO member-only plug-ins](http://www.aavso.org/vstar-members-only-plugins)
+See [AAVSO member-only plug-ins](http://www.aavso.org/vstar-members-only-plugins)
 
 ***
 
