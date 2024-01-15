@@ -75,6 +75,7 @@ The VeLa observation transformation plugin requires a function to be defined to 
 #### Create a Scatter Plot via Scripting API `scatter` function
 Here is an example of how to use the `scatter` API function with VeLa:
 ~~~
+# This is a comment.
 # y <- x^3
 
 x is seq(1.0 1000.0 1.0)
