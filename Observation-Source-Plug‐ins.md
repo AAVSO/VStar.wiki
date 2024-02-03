@@ -16,8 +16,6 @@ Description: This plugin will allow you to open files that are either in the "[A
 
 Author: David Benn working with Ken Mogul and Alan Plummer
 
-Date of last revision: April 11, 2020
-
 ***
 
 ### APASS & AAVSOnet epoch photometry observation source plug-ins
@@ -36,8 +34,6 @@ Description: This plugin allows you to open text files in the format of the [All
 
 Author: Mark Blackford & David Benn
 
-Date of last revision: 10 April 2020
-
 ***
 
 ### ASAS-SN file reader
@@ -47,8 +43,6 @@ Date of last revision: 10 April 2020
 Description: This plugin allows you to open text files in the formats of the [All-Sky Automated Survey for Supernovae (ASAS-SN)](http://www.astronomy.ohio-state.edu/asassn/index.shtml). Data files can be generated using the [ASAS-SN Sky Patrol](https://asas-sn.osu.edu/) website or downloaded from the [ASAS-SN Photometry Database](https://asas-sn.osu.edu/photometry) or [ASAS-SN Variable Stars Database](https://asas-sn.osu.edu/variables).
 
 Author: David Benn, Cliff Kotnik, Maksym Pyatnytskyy
-
-Date of last revision: 10 April 2020
 
 ***
 
@@ -65,8 +59,6 @@ To use this plugin:
 
 Author: David Benn (with inspiration, motivation, and testing help from Robert Jenkins)
 
-Date of last revision: 7 May 2020
-
 ***
 
 ### Catalina Sky Survey file reader
@@ -76,8 +68,6 @@ Date of last revision: 7 May 2020
 Description: This plugin allows you to open files in the format of the Catalina Sky Survey (http://crts.caltech.edu/index.html). To get a datafile suitable for plotting in VStar, go to the "Object Search" form here: http://nesssi.cacr.caltech.edu/cgi-bin/getcssconedbid_release2.cgi and enter the name of the object. Save the data to a file or copy and paste it into a text file. Then on VStar's menu, select File > New Star from Catalina Sky Survey File...
 
 Author: David Benn, documentation written by Gordon Myers
-
-Date of last revision: 10 April 2020
 
 ***
 
@@ -89,8 +79,6 @@ Description: This is a VStar observation source plug-in which reads DASCH (Digit
 
 Author: Paul York
 
-Date of last revision: 10 April 2020
-
 ***
 
 ### Flexible Text File Format Reader
@@ -100,8 +88,6 @@ Date of last revision: 10 April 2020
 Description: VStar​ supports loading data from plain text files which can be prepared manually. There are two kinds of such “standard” plain text files: simple format containing very basic information and AAVSO download format having many columns with very detailed information about observations. To fill a gap between the two formats, the plugin was created to read files having a format that extends the “simple” text file format.
 
 Author: Maksym Pyatnytskyy
-
-Date of last revision: 27 April 2020
 
 ***
 
@@ -113,8 +99,6 @@ Description: This plugin allows you to read light curve data for any of the Gaia
 
 Author: Cliff Kotnik working with David Benn
 
-Date of last revision: 10 April 2020
-
 ***
 
 ### Hipparcos file reader
@@ -125,8 +109,6 @@ Description: This plugin will allow you to read Hipparcos/Tycho Catalogue Data f
 
 Author: Paul York
 
-Date of last revision: 4 March 2021
-
 ***
 
 ### Kepler/TESS FITS file v2.2 observation source
@@ -136,9 +118,7 @@ Date of last revision: 4 March 2021
 Description: This plugin will allow you to import Kepler, K2, and TESS FITS file format (Version 2.0) data from the [NASA MAST Portal](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html) into VStar.
 Notes: To use this plug-in you must also download [tamfits.jar](https://www.aavso.org/files/vstar-plugins/tamfits.jar) (131K) and place it in your vstar_plugin_libs folder in your home directory. The code was developed using the Topcat FITS library. For an example on how to download and use Kepler, K2, and TESS data in VStar see the documentation.
 
-Author: David Benn working with Doug Welch. Documentation written by Brad Walter, Cliff Kotnik, and Maksym Pyatnytskyy.
-
-Date of last revision: 23 April 2020
+Author: David Benn working with Doug Welch with improvements by Cliff Kotnik and Maksym Pyatnytskyy. Documentation written by Brad Walter, Cliff Kotnik, and Maksym Pyatnytskyy.
 
 ***
 
@@ -149,8 +129,6 @@ Date of last revision: 23 April 2020
 Description: The QLP FITS plugin reads data from FITS files prepared by the QLP team from TESS Full-Frame Images ([https://archive.stsci.edu/](https://archive.stsci.edu/hlsp/qlp)).
 
 Author: Maksym Pyatnytskyy
-
-Date of last revision: 21 May 2021
 
 ***
 
@@ -163,8 +141,6 @@ Sample Data: [XZ_Cyg_S15_lightkurve.fits](https://www.aavso.org/sites/default/fi
 
 Author: Maksym Pyatnytskyy
 
-Date of last revision: 26 October 2020
-
 ***
 
 ### NSVS file reader
@@ -174,8 +150,6 @@ Date of last revision: 26 October 2020
 Description: This plugin will enable you load data you can download from the Northern Sky Variability Study (NSVS) - http://skydot.lanl.gov/nsvs/nsvs.php
 
 Author: David Benn. Documentation written by Barbara Harris.
-
-Date of last revision: 10 April 2020
 
 ***
 
@@ -190,8 +164,6 @@ Sample Data: [1SWASP+J235014.28%2B512358.8.fits](https://www.aavso.org/sites/def
 Notes: To use this plug-in you must also download [tamfits.jar](https://www.aavso.org/files/vstar-plugins/tamfits.jar) (168K) and place it in your vstar_plugin_libs folder in your home directory. The code was developed using the Topcat FITS library. Updated version includes CCD X, Y, flux, and fluxerr.
 
 Author: David Benn working with Doug Welch
-
-Date of last revision: 21 May 2021
 
 ***
 
@@ -214,8 +186,6 @@ but see the full [documentation](https://github.com/AAVSO/VStar/blob/master/plug
 
 Author: Maksym Pyatnytskyy
 
-Date of last revision: 9 May 2022
-
 ***
 
 ### ZTF observation reader
@@ -225,5 +195,3 @@ Date of last revision: 9 May 2022
 Description: This plugin allows you to retrieve light curve data from the online ZTF database. The details of the ZTF project can be found here: https://www.ztf.caltech.edu/.
 
 Author: Maksym Pyatnytskyy
-
-Date of last revision: 12 March 2023
