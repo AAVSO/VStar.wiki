@@ -18,8 +18,16 @@ Author: David Benn working with Ken Mogul and Alan Plummer
 
 ***
 
-### APASS & AAVSOnet epoch photometry observation source plug-ins
-See [AAVSO member-only plug-ins](http://www.aavso.org/vstar-members-only-plugins)
+### APASS & AAVSOnet epoch photometry observation source plug-ins _**(member-only)**_
+These plug-ins will allow you to read data from the AAVSO The AAVSO Photometric All-Sky Survey (APASS) and the AAVSOnet Epoch Photometry databases.
+
+The AAVSOnet plug-in includes epoch photometry data from BSM as well as other AAVSOnet systems.
+
+Access to these plug-ins is restricted to AAVSO members and you will have to authenticate (See the [VStar User Manual](https://github.com/AAVSO/VStar/blob/master/doc/user_manual/VStarUserManual.pdf)) the first time you access them during a VStar session.
+
+More information:
+* [APASS](https://www.aavso.org/apass)
+* [AAVSOnet epoch photometry](https://www.aavso.org/aavsonet-epoch-photometry-database)
 
 ***
 
