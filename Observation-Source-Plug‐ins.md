@@ -18,7 +18,7 @@ Author: David Benn working with Ken Mogul and Alan Plummer
 
 ***
 
-### APASS & AAVSOnet epoch photometry observation source plug-ins _**(member-only)**_
+### APASS & AAVSOnet epoch photometry observation source plug-ins _**(for members only)**_
 These plug-ins will allow you to read data from the AAVSO The AAVSO Photometric All-Sky Survey (APASS) and the AAVSOnet Epoch Photometry databases.
 
 The AAVSOnet plug-in includes epoch photometry data from BSM as well as other AAVSOnet systems.
