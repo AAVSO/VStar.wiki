@@ -29,6 +29,7 @@ The AAVSOnet plug-in includes epoch photometry data from BSM as well as other AA
 Access to these plug-ins is restricted to AAVSO members and you will have to authenticate (See the [VStar User Manual](https://github.com/AAVSO/VStar/blob/master/doc/user_manual/VStarUserManual.pdf)) the first time you access them during a VStar session.
 
 More information:
+* [AAVSO Epoch Observation Source help document](https://github.com/AAVSO/VStar/blob/master/plugin/doc/AAVSOEpochObservationSource.pdf)
 * [APASS](https://www.aavso.org/apass)
 * [AAVSOnet epoch photometry](https://www.aavso.org/aavsonet-epoch-photometry-database)
 
