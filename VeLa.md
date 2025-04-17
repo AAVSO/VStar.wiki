@@ -115,6 +115,7 @@ A range of in-built functions are available in VeLa and categorised below.
 EVAL (STRING) : LIST
 CHR (INTEGER) : STRING
 FORMAT (STRING LIST) : STRING
+INTRINSICS () : STRING
 ORD (STRING) : INTEGER
 TODAY () : REAL
 ~~~
