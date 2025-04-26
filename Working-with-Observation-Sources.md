@@ -4,6 +4,8 @@
 
 * [Accessing Gaia DR3 epoch photometry](#accessing-gaia-dr3-epoch-photometry)
 
+* [Using TESS Playground to obtain light curve data for use with TESS plugin](#using-tess-playground-to-obtain-light-curve-data-for-use-with-tess-plugin)
+
 ***
 
 # Loading ZTF data with Flexible Text Format Plug-in
@@ -118,3 +120,8 @@ Save it as `GaiaDR3.csv` in the directory where the `GaiaDR3.py` script is place
 Here is a phase plot of the data:
 
 ![VStar Open File dialog](https://github.com/AAVSO/VStar/blob/master/doc/wiki/images/gaia_dr3_via_flex_text_plugin_006.png)
+
+# Using TESS Playground to obtain light curve data for use with TESS/Kepler plugin
+
+A Kepler/TESS plugin exists for VStar, but as an alternative to using the MAST portal to obtain data, the [TESS Playground(https://eta-earth.org/tess_play.html) can be used:
+> Was your star of interest observed by TESS? If so, which sectors and which pixels contain the target? Enter the RA and Declination coordinates of a target in the box below and click on the 'Convert RA & Dec Coords' button to find out. Alternatively, you can enter a common name for a star or) web site can make this easier.
