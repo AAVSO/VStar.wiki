@@ -123,5 +123,5 @@ Here is a phase plot of the data:
 
 # Using TESS Playground to obtain light curve data for use with TESS plugin
 
-A Kepler/TESS plugin exists for VStar, but as an alternative to using the MAST portal to obtain data, the [TESS Playground(https://eta-earth.org/tess_play.html) can be used:
+A [Kepler/TESS observation source plug-in exists](https://github.com/AAVSO/VStar/wiki/Observation-Source-Plug%E2%80%90ins) for VStar, but as an alternative to using the MAST portal to obtain data, the [TESS Playground(https://eta-earth.org/tess_play.html) can be used:
 > Was your star of interest observed by TESS? If so, which sectors and which pixels contain the target? Enter the RA and Declination coordinates of a target in the box below and click on the 'Convert RA & Dec Coords' button to find out. Alternatively, you can enter a common name for a star or) web site can make this easier.
