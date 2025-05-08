@@ -28,6 +28,7 @@ VeLa can also be viewed as a domain specific language that tightly integrates wi
 ### Sequences
 A VeLa program consists of a sequence of variable and named constant bindings, function definitions and expressions.
 
+### Bindings
 A binding creates a variable, e.g.
 ~~~
 x <- 42
