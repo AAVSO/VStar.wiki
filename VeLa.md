@@ -54,21 +54,27 @@ This code defines a function called `cube` that takes a real number, computes it
 
 Functions _must_ specify the types of their parameters and if a value is to be returned, the return type must also be specified.
 
+
+
 ### Types
-VeLa supports values of the following types:
+VeLa supports values of the following types, with examples:
 * integer (e.g. 42)
 * real (e.g. 4.2)
 * boolean (true or false)
 * string (e.g. "42")
 * list (e.g. [41 42 43])
-* function (e.g. `function(n:integer) : integer { n^3 } (3)` or `λ(n:integer) : integer { n^3 } (3))` (`λ` or `Λ`))
+* function, e.g.
+  * `function(n:integer) : integer { n^3 } (3)`,
+  * `λ(n:integer) : integer { n^3 } (3))` (`λ` or `Λ`)
 
 ### Expressions
 VeLa expressions consist of values of these types combined in various ways.
 
 ### Selection
 #### `if` statement
-The form of an `if` expression is `if boolean-expression then expression1 else expression2` with `else expression2` being optional. If `boolean-expression` is true, `expression1` is the result of the whole `if` expression, otherwise `expression2` results. 
+The form of an `if` expression is `if boolean-expression then expression1 else expression2` with `else expression2` being optional. If `boolean-expression` is true, `expression1` is the result of the whole `if` expression, otherwise `expression2` results.
+
+Below is an example of its use in a function.
 ~~~
 n!(n:integer) : integer {
     if n = 0 then 1 else n*n!(n-1)
