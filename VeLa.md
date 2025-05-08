@@ -61,30 +61,33 @@ VeLa supports values of the following types:
 * boolean (true or false)
 * string (e.g. "42")
 * list (e.g. [41 42 43])
-* function (e.g. `function(n:integer) : integer { n^3 } (3)` | `λ(n:integer) : integer { n^3 } (3))
+* function (e.g. `function(n:integer) : integer { n^3 } (3)` or `λ(n:integer) : integer { n^3 } (3))` (`λ` or `Λ`))
 
 ### Expressions
-VeLa expression consist of 
-TODO in expressions section: keyword `` or the Greek letter lambda (`λ` or `Λ`).
-
-As noted above, variables and named constants take on the type of the first value assigned to them.
+VeLa expressions consist of values of these types combined in various ways.
 
 ### Selection
-
-TODO: example of `if`...
+#### `if` statement
+The form of an `if` expression is `if boolean-expression then expression1 else expression2` with `else expression2` being optional. If `boolean-expression` is true, `expression1` is the result of the whole `if` expression, otherwise `expression2` results. 
 ~~~
 n!(n:integer) : integer {
-    if n <= 0 then 1 else n*n!(n-1)
+    if n = 0 then 1 else n*n!(n-1)
 }
 ~~~
 
+#### `when` statement
+TODO
+
 ### Iteration
+#### `while` statement
+TODO
 
 ### Grammar
 Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
 
 ## Examples
 #### Numeric expression
+# TODO: update with latest
 Any text entry box in VStar that accepts a numeric value can instead receive a numeric VeLa expression.
 
 Expressions such as `2457529.5-365.25*5` or `today()-365.25*5` could be used as the minimum JD when loading a dataset from AID.
