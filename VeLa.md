@@ -71,8 +71,10 @@ VeLa supports values of the following types, with examples:
 VeLa expressions consist of values of these types combined in various ways.
 
 ### Selection
-#### `if` statement
-The form of an `if` expression is `if boolean-expression then expression1 else expression2` with `else expression2` being optional. If `boolean-expression` is true, `expression1` is the result of the whole `if` expression, otherwise `expression2` results.
+`if` and `when` constructs allow choices to be made, different branches of code to be taken or expressions evaluated.
+
+#### `if`
+The form of an `if` expression is `if boolean-expression then consequent1 else consequent2` with `else consequent2` being optional. If `boolean-expression` is true, `consequent1` is the result of the whole `if` expression, otherwise `consequent2` results.
 
 Below is an example of its use in a function.
 ~~~
@@ -81,11 +83,13 @@ n!(n:integer) : integer {
 }
 ~~~
 
-#### `when` statement
+If the consequent is a binding instead of an expression, no result is returned from an `if` expression, and `if` is treated as a statement.
+
+#### `when`
 TODO
 
 ### Iteration
-#### `while` statement
+#### `while`
 TODO
 
 ### Grammar
