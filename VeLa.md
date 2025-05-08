@@ -54,8 +54,6 @@ This code defines a function called `cube` that takes a real number, computes it
 
 Functions _must_ specify the types of their parameters and if a value is to be returned, the return type must also be specified.
 
-
-
 ### Types
 VeLa supports values of the following types, with examples:
 * integer (e.g. 42)
@@ -68,7 +66,7 @@ VeLa supports values of the following types, with examples:
   * `λ(n:integer) : integer { n^3 } (3))` (`λ` or `Λ`)
 
 ### Expressions
-VeLa expressions consist of values of these types combined in various ways.
+VeLa expressions consist of values of these types combined in various ways using functions, selection, and iteration constructs.
 
 ### Selection
 `if` and `when` constructs allow choices to be made, different branches of code to be taken or expressions evaluated.
