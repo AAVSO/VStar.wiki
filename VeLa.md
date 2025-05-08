@@ -25,6 +25,21 @@ VeLa is a simple functional language with:
 VeLa can also be viewed as a domain specific language that tightly integrates with VStar. Many other languages are either too verbose (e.g. Java) or too weakly typed (e.g. JavaScript) for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented.
 
 ## Syntax
+### Sequences
+A VeLa program consists of a sequence of variable and named constant bindings, function definitions and expressions.
+
+A binding creates a variable, e.g.
+~~~
+x <- 42
+~~~
+or a named constant:
+~~~
+x is 42
+~~~
+that takes on the type of the first value it is bound to. In these examples, the type is `integer`.
+
+A named constant binding cannot be changed. The type of a variable binding cannot be changed.
+
 ### Grammar
 Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
 
