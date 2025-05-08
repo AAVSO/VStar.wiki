@@ -42,7 +42,7 @@ that takes on the type of the first value it is bound to. In these examples, the
 A named constant binding cannot be changed. The type of a variable binding cannot be changed and should be preferred unless variability is actually required.
 
 ### Function Definitions
-A function starts with a name, followed by zero or more typed parameters, between parentheses, separated by spaces, and then an optional return type. The body of the function comes next. The function can be preceded by a help comment that can later be accessed via the `help` function, e.g. `help(cos)`. The last expression computed is returned as the value of a function.
+A function starts with a name, followed by zero or more typed parameters, between parentheses, separated by spaces, and then an optional return type. The body of the function comes next. The function can be preceded by a help comment that can later be accessed via the `help` function, e.g. `help(find)`. The last expression computed is returned as the value of a function.
 
 This dry, abstract description is best illustrated by an example:
 ~~~
@@ -52,12 +52,33 @@ cube(n:real) : real {
 ~~~
 This code defines a function called `cube` that takes a real number, computes its cube, and returns it.
 
+Functions _must_ specify the types of their parameters and if a value is to be returned, the return type must also be specified.
+
 ### Types
-Before continuing ...
+VeLa supports values of the following types:
+* integer (e.g. 42)
+* real (e.g. 4.2)
+* boolean (true or false)
+* string (e.g. "42")
+* list (e.g. [41 42 43])
+* function (e.g. `function(n:integer) : integer { n^3 } (3)` | `λ(n:integer) : integer { n^3 } (3))
 
 ### Expressions
+VeLa expression consist of 
+TODO in expressions section: keyword `` or the Greek letter lambda (`λ` or `Λ`).
 
-TODO in expressions section: keyword `function` or the Greek letter lambda (`λ` or `Λ`).
+As noted above, variables and named constants take on the type of the first value assigned to them.
+
+### Selection
+
+TODO: example of `if`...
+~~~
+n!(n:integer) : integer {
+    if n <= 0 then 1 else n*n!(n-1)
+}
+~~~
+
+### Iteration
 
 ### Grammar
 Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
