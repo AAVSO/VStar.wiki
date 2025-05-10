@@ -72,7 +72,7 @@ VeLa expressions consist of values of these types combined in various ways using
 `if` and `when` constructs allow choices to be made, different branches of code to be taken or expressions evaluated.
 
 #### `if`
-The form of an `if` expression is `if boolean-expression then consequent1 else consequent2` with `else consequent2` being optional. If `boolean-expression` is true, `consequent1` is the result of the whole `if` expression, otherwise `consequent2` results.
+The form of an `if` expression is `if _boolean-expression_ then _consequent1_ else _consequent2_` with `else _consequent2_` being optional. If `_boolean-expression_` is true, `_consequent1_` is the result of the whole `if` expression, otherwise `_consequent2_` results.
 
 Below is an example of its use in a function.
 ~~~
