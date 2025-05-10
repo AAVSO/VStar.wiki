@@ -99,7 +99,6 @@ Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/
 
 ## Examples
 #### Numeric expression
-# TODO: update with latest
 Any text entry box in VStar that accepts a numeric value can instead receive a numeric VeLa expression.
 
 Expressions such as `2457529.5-365.25*5` or `today()-365.25*5` could be used as the minimum JD when loading a dataset from AID.
@@ -169,8 +168,7 @@ map(fact [1 2 3 4 5 6 7 8 9 10])
 
 <img src="https://sourceforge.net/p/vstar/wiki/VeLa/attachment/VeLa%20dialog.png" width="500"/>
 
-## Intrinsic variable bindings
-#### General
+## Intrinsic named constants
 ~~~
 π 
 pi
