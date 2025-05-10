@@ -9,7 +9,7 @@ VeLa (**V**Star **e**xpression **La**nguage) is a general purpose programming la
 
 VeLa is a simple functional language with:
 * integer, real, string, boolean, list, function types
-* variables that take on the type of the value to which they are first bound via the `<-` binding (assignment) operator (e.g. `n <- 1`)
+* variables that take on the type of the value to which they are first bound via the `<-` (assignment) operator (e.g. `n <- 1`)
 * named constants via the **is** operator (e.g. `π is 3.1415926`)
 * case insensitive, Unicode keyword, variable, and function names
 * statically typed, recursive, higher order, named or anonymous functions that may be overloaded by parameter type
@@ -65,6 +65,8 @@ VeLa supports values of the following types, with examples:
   * `function(n:integer) : integer { n^3 } (3)`,
   * `λ(n:integer) : integer { n^3 } (3))` (`λ` or `Λ`)
 
+There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any)` where values of any type can be appended to a list. This type cannot be used explicitly in VeLa code.
+
 ### Expressions
 VeLa expressions consist of values of these types combined in various ways using functions, selection, and iteration constructs.
 
@@ -72,7 +74,7 @@ VeLa expressions consist of values of these types combined in various ways using
 `if` and `when` constructs allow choices to be made, different branches of code to be taken or expressions evaluated.
 
 #### `if`
-The form of an `if` expression is `if boolean-expression then consequent1 else consequent2` with `else consequent2` being optional. If `boolean-expression` is true, `consequent1` is the result of the whole `if` expression, otherwise `consequent2` results.
+The form of an `if` expression is `if` _boolean-expression_ `then` _consequent1_ `else` _consequent2_ with `else` _consequent2_ being optional. If _boolean-expression_ is `true`, _consequent1_ is the result of the whole `if` expression, otherwise _consequent2_ results.
 
 Below is an example of its use in a function.
 ~~~
@@ -89,6 +91,8 @@ TODO
 ### Iteration
 #### `while`
 TODO
+
+### Intrinsic Functions
 
 ### Grammar
 Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
@@ -150,11 +154,10 @@ y is map(function(n:real):real{n^3} x)
 
 scatter("Cubes" "x" "x^3" x y)
 ~~~
-After entering this code and clicking Run in the `Tools` -> `VeLa`... dialog, you will see a new Cubes tab with a plot of the cubes of x from 1 to 1000.
+After entering this code and clicking `Run` in the `Tools` -> `VeLa`... dialog, you will see a new Cubes tab with a plot of the cubes of x from 1 to 1000.
 
 ## Running VeLa Code
 VeLa code can be entered into a dialog (`Tools -> VeLa`) to test it before use in one of the contexts outlined above, e.g.
-
 ~~~
 fact(n : integer) : integer {
     when n = 0 -> 1
@@ -176,11 +179,29 @@ e
 ## Intrinsic functions
 A range of in-built functions are available in VeLa and categorised below.
 
+The `help` function can be used to find out at least the parameter types and return type of a function. In some cases, a help comment is included, e.g.
+~~~
+help(ord chr)
+~~~
+gives:
+~~~
+ORD(character:STRING) : INTEGER
+Returns an ordinal value given a single character string.
+
+CHR(ordinalValue:INTEGER) : STRING
+Returns a single character string given an ordinal value.
+~~~
+
+The next section summarises the available functions but `help` can be used to find more information in some cases.
+
+The function `intrinsics` can be used to get a complete list of available intrinsic vs user-defined) VeLa functions.
+
 #### General
 ~~~
 EVAL (STRING) : LIST
 CHR (INTEGER) : STRING
 FORMAT (STRING LIST) : STRING
+HELP(ANY) : STRING
 INTRINSICS () : STRING
 ORD (STRING) : INTEGER
 TODAY () : REAL
@@ -188,8 +209,8 @@ TODAY () : REAL
 
 ####  I/O
 ~~~
-PRINT(...)
-PRINTLN(...)
+PRINT(ANY)
+PRINTLN(ANY)
 NEXTCHAR () : STRING
 ~~~
 
@@ -198,11 +219,13 @@ NEXTCHAR () : STRING
 APPEND (LIST ANY) : LIST
 CONCAT (LIST LIST) : LIST
 FILTER (FUNCTION LIST) : LIST
+FIND(FUNCTION LIST) : ANY
 FOR (FUNCTION LIST) : ANY
 HEAD (LIST) : ANY
 LENGTH (LIST) : INTEGER
 MAP (FUNCTION LIST) : LIST
 NTH (LIST INTEGER) : ANY
+PAIRWISEFIND(FUNCTION LIST ANY) : ANY
 REDUCE (FUNCTION LIST ANY)  : ANY
 TAIL (LIST) : LIST
 ~~~
