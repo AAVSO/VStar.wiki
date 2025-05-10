@@ -62,10 +62,10 @@ VeLa supports values of the following types, with examples:
 * string (e.g. "42")
 * list (e.g. [41 42 43])
 * function, e.g.
-  * `function(n:integer) : integer { n^3 } (3)`,
-  * `λ(n:integer) : integer { n^3 } (3))` (`λ` or `Λ`)
+  * `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
+    * `λ(n:integer) : integer { n^3 } (3))`
 
-There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any)` where values of any type can be appended to a list. This type cannot be used explicitly in VeLa code.
+There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot be used explicitly in VeLa code.
 
 ### Expressions
 VeLa expressions consist of values of these types combined in various ways using functions, selection, and iteration constructs.
