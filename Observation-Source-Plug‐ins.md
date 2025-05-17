@@ -18,7 +18,7 @@ Author: David Benn working with Ken Mogul and Alan Plummer
 
 ***
 
-### AAVSO Photometry Search Export file reader
+### AAVSO Photometry Search Export Format file reader
 
 Description: This plug-in reads files exported in CSV format from the [AAVSO Photometry Search](https://apps.aavso.org/v2/data/search/photometry) page.
 
