@@ -167,7 +167,8 @@ Author: David Benn. Documentation written by Barbara Harris.
 
 ### Photometry Search Export file reader
 
-Description: This plug-in reads exported CSV files from https://apps.aavso.org/v2/data/search/photometry/
+Description: This plug-in reads **CSV** files exported from https://apps.aavso.org/v2/data/search/photometry
+
 Author: David Benn.
 
 ***
