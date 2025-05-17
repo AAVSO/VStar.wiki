@@ -165,6 +165,13 @@ Author: David Benn. Documentation written by Barbara Harris.
 
 ***
 
+### Photometry Search Export file reader
+
+Description: This plug-in reads exported CSV files from https://apps.aavso.org/v2/data/search/photometry/
+Author: David Benn.
+
+***
+
 ### SuperWASP file observation reader
 
 [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/SuperWASPFITSObservationSource.pdf)
