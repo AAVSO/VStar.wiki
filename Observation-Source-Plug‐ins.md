@@ -18,6 +18,14 @@ Author: David Benn working with Ken Mogul and Alan Plummer
 
 ***
 
+### AAVSO Photometry Search Export file reader
+
+Description: This plug-in reads files exported in CSV format from the [AAVSO Photometry Search](https://apps.aavso.org/v2/data/search/photometry) page.
+
+Author: David Benn
+
+***
+
 ### APASS & AAVSOnet epoch photometry observation source plug-ins
 
 _**(for members only)**_
@@ -162,14 +170,6 @@ Author: Maksym Pyatnytskyy
 Description: This plugin will enable you load data you can download from the Northern Sky Variability Study (NSVS) - http://skydot.lanl.gov/nsvs/nsvs.php
 
 Author: David Benn. Documentation written by Barbara Harris.
-
-***
-
-### AAVSO Photometry Search Export file reader
-
-Description: This plug-in reads files exported in CSV format from the [AAVSO Photometry Search](https://apps.aavso.org/v2/data/search/photometry) page.
-
-Author: David Benn
 
 ***
 
