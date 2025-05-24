@@ -67,11 +67,11 @@ Variable, constant, function, and parameter names must start with an alphabetic 
 
 ### Types
 VeLa supports values of the following types, with examples:
-* integer (e.g. 42)
-* real (e.g. 4.2)
-* boolean (true or false)
-* string (e.g. "42")
-* list (e.g. [41 42 43])
+* integer (e.g. `42`)
+* real (e.g. `4.2`)
+* boolean (`true` or `false`)
+* string (e.g. `"42"`)
+* list (e.g. `[41 42 43]`)
   * note the absence of commas between list elements
 * function, e.g.
   * `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
