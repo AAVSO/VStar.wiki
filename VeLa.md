@@ -78,7 +78,7 @@ VeLa expressions consist of values of these types combined in various ways using
 #### `if`
 The form of an `if` expression is `if` _boolean-expression_ `then` _consequent1_ `else` _consequent2_ with `else` _consequent2_ being optional. If _boolean-expression_ is `true`, _consequent1_ is the result of the whole `if` expression, otherwise _consequent2_ results.
 
-Below is an example of its use in a function.
+Below is an example of its use in a function (recursive factorial: `n!`).
 ~~~
 n!(n:integer) : integer {
     if n = 0 then 1 else n*n!(n-1)
