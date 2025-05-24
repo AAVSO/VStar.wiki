@@ -204,6 +204,9 @@ f(t : real) : real {
 ~~~
 but see the full [documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VeLa%20Model%20Source%20Plug-In.pdf) for more details.
 
+Known Bugs:
+* https://github.com/AAVSO/VStar/issues/487
+
 Author: Maksym Pyatnytskyy
 
 ***
