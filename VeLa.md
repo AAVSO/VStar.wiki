@@ -54,6 +54,8 @@ This code defines a function called `cube` that takes a real number, computes it
 
 Functions _must_ specify the types of their parameters and if a value is to be returned, the return type must also be specified.
 
+The VeLa interpreter checks the types of variables and functions at run-time. Unlike some dynamically typed languages, a function will not run at all if the types of its parameter list (so-called "_formal_ parameters") are not compatible with the _actual_ parameters passed to it.
+
 ### Types
 VeLa supports values of the following types, with examples:
 * integer (e.g. 42)
@@ -65,7 +67,7 @@ VeLa supports values of the following types, with examples:
   * `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
     * `λ(n:integer) : integer { n^3 } (3))`
 
-There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot be used explicitly in VeLa code.
+There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot currently be used explicitly in VeLa code, but that may change in future (see https://github.com/AAVSO/VStar/issues/199).
 
 ### Expressions
 VeLa expressions consist of values of these types combined in various ways using functions, selection, and iteration constructs.
