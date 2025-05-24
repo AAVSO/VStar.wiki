@@ -155,7 +155,7 @@ y is map(function(n:real):real{n^3} x)
 
 scatter("Cubes" "x" "x^3" x y)
 ~~~
-After entering this code and clicking `Run` in the `Tools` -> `VeLa`... dialog, you will see a new Cubes tab with a plot of the cubes of x from 1 to 1000.
+After entering this code and clicking `Run` in the `Tools` -> `VeLa`... dialog, a new Cubes tab will be added with a plot of the cubes of x from 1 to 1000.
 
 ## Running VeLa Code
 VeLa code can be entered into a dialog (`Tools -> VeLa`) to test it before use in one of the contexts outlined above, e.g.
