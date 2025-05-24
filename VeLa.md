@@ -54,7 +54,16 @@ This code defines a function called `cube` that takes a real number, computes it
 
 Functions _must_ specify the types of their parameters and if a value is to be returned, the return type must also be specified.
 
+Spaces, not commas, separate multiple parameters, e.g.
+~~~
+apply_f_to_list(f:function xs:list) : list {
+  map(f xs)
+}
+~~~
 The VeLa interpreter checks the types of variables and functions at run-time. Unlike some dynamically typed languages, a function will not run at all if the types of its parameter list (so-called "_formal_ parameters") are not compatible with the _actual_ parameters passed to it.
+
+### Names
+Variable, constant, function, and parameter names must start with an alphabetic character (letter) or underscore and can be followed by multiple letters, underscores, digits, and the symbols: `? ! & % # $`.
 
 ### Types
 VeLa supports values of the following types, with examples:
@@ -63,6 +72,7 @@ VeLa supports values of the following types, with examples:
 * boolean (true or false)
 * string (e.g. "42")
 * list (e.g. [41 42 43])
+  * note the absence of commas between list elements
 * function, e.g.
   * `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
     * `λ(n:integer) : integer { n^3 } (3))`
