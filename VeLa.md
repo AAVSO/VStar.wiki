@@ -17,7 +17,7 @@ VeLa is a simple functional language with:
 * numeric operators: `+ - * / ^`
 * string operators: `+` `in`
 * logical operators: `not`, `and`, `or`
-* relational operators: `= <> > < >= <= =~`
+* relational operators: `= <> > < >= <=
 * list operators: `in`
 * regular expressions (Java syntax, see [Summary of regular-expression constructs](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)) for use with `=~` (approximately equal) operator
 * collection of useful intrinsic functions (see list at end)
