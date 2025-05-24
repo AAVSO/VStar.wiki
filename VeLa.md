@@ -14,13 +14,13 @@ VeLa is a simple functional language with:
 * case insensitive, Unicode keyword, variable, and function names
 * statically typed, recursive, higher order, named or anonymous functions that may be overloaded by parameter type
 * selection (`when`) and iteration (`while`)
-* numeric operators: + - * / ^
-* string operators: + `in`
-* logical operators: not, and, or
-* relational operators: = <> > < >= <= =~
+* numeric operators: `+ - * / ^`
+* string operators: `+` `in`
+* logical operators: `not`, `and`, `or`
+* relational operators: `= <> > < >= <= =~`
 * list operators: `in`
-* regular expressions (Java syntax) for use with =~ (approximately equal) operator
-* intrinsic functions (see below)
+* regular expressions ([Java syntax](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)) for use with `=~` (approximately equal) operator
+* collection of useful intrinsic functions (see list at end)
 
 VeLa can also be viewed as a domain specific language that tightly integrates with VStar. Many other languages are either too verbose (e.g. Java) or too weakly typed (e.g. JavaScript) for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented.
 
