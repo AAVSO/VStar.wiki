@@ -22,7 +22,7 @@ VeLa is a simple functional language with:
 * regular expressions (Java syntax, see [Summary of regular-expression constructs](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)) for use with `=~` (approximately equal) operator
 * collection of useful intrinsic functions (see list at end)
 
-VeLa is a dynamically type, domain specific language that integrates with VStar. Many other languages are either too verbose or too weakly typed for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented. A significant advantage is control over evolution, implementation, and integration with VStar.
+VeLa is a dynamically type, domain specific language primarily intended for use within VStar. Many other languages are either too verbose or too weakly typed for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented. A significant advantage is control over evolution, implementation, and integration with VStar.
 
 ## Syntax
 ### Sequences
