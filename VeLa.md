@@ -19,7 +19,7 @@ VeLa is a simple functional language with:
 * logical operators: `not`, `and`, `or`
 * relational operators: `= <> > < >= <= =~`
 * list operators: `in`
-* regular expressions ([Java syntax](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)) for use with `=~` (approximately equal) operator
+* regular expressions (Java syntax, see [Summary of regular-expression constructs](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)) for use with `=~` (approximately equal) operator
 * collection of useful intrinsic functions (see list at end)
 
 VeLa can also be viewed as a domain specific language that tightly integrates with VStar. Many other languages are either too verbose (e.g. Java) or too weakly typed (e.g. JavaScript) for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented.
