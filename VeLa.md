@@ -24,7 +24,7 @@ VeLa is a simple functional language with:
 
 VeLa is an interpreted, dynamically type, domain specific language primarily intended for use within VStar.
 
-Many other languages are either too verbose or too weakly typed for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented. A significant advantage is control over evolution, implementation, and integration with VStar.
+Many other languages are too verbose or too weakly typed for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented. A significant advantage is control over evolution, implementation, and integration with VStar.
 
 VeLa code is translated from text into a more efficient internal representation before execution.
 
@@ -32,7 +32,7 @@ VeLa code is translated from text into a more efficient internal representation 
 ### Sequences
 A VeLa program consists of a sequence of variable and named constant bindings, function definitions and expressions.
 
-### Bindings
+### Variable and Constant Bindings
 A binding creates a variable, e.g.
 ~~~
 x <- 42
