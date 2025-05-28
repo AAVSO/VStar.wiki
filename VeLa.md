@@ -66,7 +66,27 @@ apply_f_to_list(f:function xs:list) : list {
 ~~~
 The VeLa interpreter checks the types of variables and functions at run-time. Unlike some dynamically typed languages, a function will not run at all if the types of its parameter list (so-called "_formal_ parameters") are not compatible with the _actual_ parameters passed to it.
 
-Functions are also expressions, so can be bound to variables or named constants, passed as function parameters, and returned from functions, i.e. they are higher-order functions (HOFs).
+Functions may be _overloaded_, having the same name but different parameter or return types, e.g.
+~~~
+f(n:integer):integer{
+  n^4
+}
+
+f(n:real):real{
+  n^4
+}
+~~~
+If called with an integer parameter, the first function will be invoked. If called with a real parameter, the second function will be invoked, e.g. `f(2.0)` will return `16` as will `f(2)`. The difference in the value returned can be seen with the `help` function, e.g. `help(f(2.0)`:
+~~~
+REAL : 16
+~~~
+If the actual parameter does not match any known form of the function, e.g. `f("2")`, an error such as this will follow:
+~~~
+Invalid parameters for function "F":
+ F(N:INTEGER) : INTEGER
+ F(N:REAL) : REAL
+~~~
+Their higher-order nature means that functions are also expressions, so can be bound to variables or named constants, passed as function parameters, and returned from functions, i.e. they are higher-order functions (HOFs).
 
 An anonymous function can be introduced with the `function` keyword or the `λ` (lambda symbol), e.g.
 ~~~
