@@ -45,7 +45,7 @@ that takes on the type of the first value it is bound to. In these examples, the
 
 A named constant binding cannot be changed. The type of a variable binding cannot be changed and should be preferred unless variability is actually required.
 
-### Function Definitions
+### Functions
 A function starts with a name, followed by zero or more typed parameters, between parentheses, separated by spaces, and then an optional return type. The body of the function comes next. The function can be preceded by a help comment that can later be accessed via the `help` function, e.g. `help(find)`. The last expression computed is returned as the value of a function.
 
 This dry, abstract description is best illustrated by an example:
