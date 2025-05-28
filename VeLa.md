@@ -66,6 +66,14 @@ apply_f_to_list(f:function xs:list) : list {
 ~~~
 The VeLa interpreter checks the types of variables and functions at run-time. Unlike some dynamically typed languages, a function will not run at all if the types of its parameter list (so-called "_formal_ parameters") are not compatible with the _actual_ parameters passed to it.
 
+Functions are also expressions, so can be bound to variables or named constants, passed as function parameters, and returned from functions, i.e. they are higher-order functions (HOFs).
+
+An anonymous function can be introduced with the `function` keyword or the `λ` (lambda symbol), e.g.
+~~~
+find(λ(n:integer):boolean{n > 10} [4 6 10 21 8 42])
+~~~
+This returns `3`, the index of `21` in the list to which the `find` function applies an anonymous function that takes an integer and returns true if that number is greater is `10`, terminating the execution of `find`.
+ 
 ### Names
 Variable, constant, function, and parameter names must start with an alphabetic character (letter) or underscore and can be followed by multiple letters, underscores, digits, and the symbols: `? ! & % # $`.
 
@@ -114,8 +122,8 @@ f(t:real) : real {
         t >= 2451519.71482 and t < 2451541.82028 -> 0.027192077131*t + -66658.4048747983
         true  -> 0.038448083037*t + -94252.97408292542
 }
-The LISP language has a similar construct called `cond` for _conditional_.
 ~~~
+This is similar to the `cond` (_conditional_) construct in the LISP language.
 
 ### Iteration
 #### `while`
