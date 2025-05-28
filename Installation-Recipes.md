@@ -18,7 +18,6 @@ Vstar for Windows is distributed in a form of a ZIP-package (requires manual ins
 Go to https://github.com/AAVSO/VStar/releases. Select the newest release available. You will see a list of installation packages. For Windows, as mentioned before, two types of packages are available: ZIP-package (**vstar-(version)-win.zip**) and executable installer (also zipped: **VStarWinSetup-(version).zip**).
 
 ### Manual installation from ZIP-package
-
 Download **vstar-(version)-win.zip**. Unpack it into the desired location (for example, to the Documents folder or to your home folder). Inside the _vstar_ folder, find the _VStar.exe_ executable file and launch it like any other application.
 You can also create desktop and user menu shortcuts to VStar.exe launching _CreateVStarShortcuts.vbs_ script.
 
