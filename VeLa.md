@@ -106,7 +106,36 @@ TODO
 
 ### Iteration
 #### `while`
-TODO
+Loops in VeLa are often unnecessary due to functions that operation on lists such as `find`, `map`, `for`, but where general purpose iteration is required, the `while` loop can be used.
+
+The form of a `while` expression is `while` _boolean-expression_ _body_. Here is an example:
+~~~
+i <- 1
+while i <= 10 {
+  println(format("%d^3 = %d" [i i^3]))
+  i <- i + 1
+}
+~~~ 
+Running this gives:
+~~~
+1^3 = 1
+2^3 = 8
+3^3 = 27
+4^3 = 64
+5^3 = 125
+6^3 = 216
+7^3 = 343
+8^3 = 512
+9^3 = 729
+10^3 = 1000
+~~~
+The same effect could be achieved via the `for` function which applies a function (procedure in this case) on each element of a list, in this case the integer sequence 1..10. The advantage here is that there is no variable increment necessary.
+~~~
+for(λ(i:integer){
+      println(format("%d^3 = %d" [i i^3]))
+    }
+    seq(1 10 1))
+~~~
 
 ### Intrinsic Functions
 
