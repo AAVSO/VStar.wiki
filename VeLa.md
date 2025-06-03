@@ -3,7 +3,7 @@
 
 * [Introduction](#introduction)
 * [Sequences](#sequences)
-* [Variable and constant bindings](#variable-and-constant-bindings)
+* [Bindings](#bindings)
 * [Functions](#functions)
 * [Names](#names)
 * [Types](#types)
@@ -38,7 +38,7 @@ VeLa is a simple functional language with:
 * regular expressions (Java syntax, see [Summary of regular-expression constructs](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)) for use with `=~` (approximately equal) operator
 * collection of useful intrinsic functions (see list at end)
 
-VeLa is an interpreted, dynamically type, domain specific language primarily intended for use within VStar.
+VeLa is an interpreted, dynamically typed, domain specific language primarily intended for use within VStar.
 
 Many other languages are too verbose or too weakly typed for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented. A significant advantage is control over evolution, implementation, and integration with VStar.
 
@@ -47,7 +47,7 @@ VeLa code is translated from text into a more efficient internal representation 
 ## Sequences
 A VeLa program consists of a sequence of variable and named constant bindings, function definitions and expressions.
 
-## Variable and Constant Bindings
+## Bindings
 A binding creates a variable, e.g.
 ~~~
 x <- 42
