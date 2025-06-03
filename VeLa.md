@@ -3,7 +3,7 @@
 
 * [Introduction](#introduction)
 * [Sequences](#sequences)
-* [Variable and Constant Bindings](#variable-and-constant-bindings)
+* [Variable and constant bindings](#variable-and-constant-bindings)
 * [Functions](#functions)
 * [Names](#names)
 * [Types](#types)
@@ -12,7 +12,7 @@
 * [Iteration](#iteration)
 * [Grammar](#grammar)
 * [Examples](#examples)
-* [Running VeLa Code](#running-vela-code)
+* [Running VeLa code](#running-vela-code)
 * [Intrinsic named constants](#intrinsic-named-constants)
 * [Intrinsic functions](#intrinsic-functions)
 
