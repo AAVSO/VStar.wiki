@@ -213,7 +213,7 @@ reduce(λ(a:integer b:integer):integer{a+b}
 ~~~ 
 
 ## Grammar
-Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
+Here is the full [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
 
 ## Examples
 ### Numeric expression
