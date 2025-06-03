@@ -1,5 +1,5 @@
 # Installing and running VStar and plug-ins
-* [Prerequisites](prerequisites)
+* [Prerequisites](#prerequisites)
 * [How to install VStar under Windows](#how-to-install-vstar-under-windows)
 * [How to install VStar under Mac OS X](#how-to-install-vstar-under-mac-os-x)
 * [How to install VStar under Linux or other environments in which a bash shell can be used](#how-to-install-vstar-under-linux-or-other-environments-in-which-a-bash-shell-can-be-used)
