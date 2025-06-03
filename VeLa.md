@@ -2,7 +2,19 @@
 100" align="right"/></a>
 
 * [Introduction](#introduction)
-* [Syntax](#syntax)
+* [Sequences](#sequences)
+* [Variable and Constant Bindings](#variable-and-constant-bindings)
+* [Functions](#functions)
+* [Names](#names)
+* [Types](#types)
+* [Expressions](#expressions)
+* [Selection](#selection)
+* [Iteration](#iteration)
+* [Grammar](#grammar)
+* [Examples](#examples)
+* [Running VeLa Code](#running-vela-code)
+* [Intrinsic named constants](#intrinsic-named-constants)
+* [Intrinsic functions](#intrinsic-functions)
 
 ## Introduction
 VeLa (**V**Star **e**xpression **La**nguage) is a general purpose programming language that, within VStar, can be used to:
@@ -32,11 +44,10 @@ Many other languages are too verbose or too weakly typed for the intended purpos
 
 VeLa code is translated from text into a more efficient internal representation before execution.
 
-## Syntax
-### Sequences
+## Sequences
 A VeLa program consists of a sequence of variable and named constant bindings, function definitions and expressions.
 
-### Variable and Constant Bindings
+## Variable and Constant Bindings
 A binding creates a variable, e.g.
 ~~~
 x <- 42
@@ -49,7 +60,7 @@ that takes on the type of the first value it is bound to. In these examples, the
 
 A named constant binding cannot be changed. The type of a variable binding cannot be changed and should be preferred unless variability is actually required.
 
-### Functions
+## Functions
 A function starts with a name, followed by zero or more typed parameters, between parentheses, separated by spaces, and then an optional return type. The body of the function comes next. The function can be preceded by a help comment that can later be accessed via the `help` function, e.g. `help(find)`. The last expression computed is returned as the value of a function.
 
 This dry, abstract description is best illustrated by an example:
@@ -98,10 +109,10 @@ find(λ(n:integer):boolean{n > 10} [4 6 10 21 8 42])
 ~~~
 This returns `3`, the index of `21` in the list to which the `find` function applies an anonymous function that takes an integer and returns true if that number is greater is `10`, terminating the execution of `find`.
  
-### Names
+## Names
 Variable, constant, function, and parameter names must start with an alphabetic character (letter) or underscore and can be followed by multiple letters, underscores, digits, and the symbols: `? ! & % # $`.
 
-### Types
+## Types
 VeLa supports values of the following types, with examples:
 * integer (e.g. `42`)
 * real (e.g. `4.2`)
@@ -115,13 +126,13 @@ VeLa supports values of the following types, with examples:
 
 There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot currently be used explicitly in VeLa code, but that may change in future (see https://github.com/AAVSO/VStar/issues/199).
 
-### Expressions
+## Expressions
 VeLa expressions consist of values of these types combined in various ways using functions, selection, and iteration constructs.
 
-### Selection
+## Selection
 `if` and `when` constructs allow choices to be made, different branches of code to be taken or expressions evaluated.
 
-#### `if`
+### `if`
 The form of an `if` expression is `if` _boolean-expression_ `then` _consequent1_ `else` _consequent2_ with `else` _consequent2_ being optional. If _boolean-expression_ is `true`, _consequent1_ is the result of the whole `if` expression, otherwise _consequent2_ results.
 
 Below is an example of its use in a function (recursive factorial: `n!`).
@@ -133,7 +144,7 @@ n!(n:integer) : integer {
 
 If the consequent is a binding instead of an expression, no result is returned from an `if` expression, and `if` is treated as a statement.
 
-#### `when`
+### `when`
 The `when` statement is a selection construct that checks a series of Boolean expressions one by one, returning the value of the first matching expression. The form of a `when` expression is `when` _boolean-expression1_ -> _consequent1_ _boolean-expression2_ -> _consequent2_ .. _boolean-expressionN_ -> _consequentN_).
 
 Here is an example of a function that takes a real value, `t`, and uses a `when` expression to return the value of an expression of the form `mt + b` (a linear equation). 
@@ -149,8 +160,8 @@ f(t:real) : real {
 ~~~
 This is similar to the `cond` (_conditional_) construct in the LISP language.
 
-### Iteration
-#### `while`
+## Iteration
+### `while`
 Loops in VeLa are often unnecessary due to functions that operation on lists such as `find`, `map`, `for`, but where general purpose iteration is required, the `while` loop can be used.
 
 The form of a `while` expression is `while` _boolean-expression_ _body_. Here is an example:
@@ -201,20 +212,18 @@ reduce(λ(a:integer b:integer):integer{a+b}
        0)
 ~~~ 
 
-### Intrinsic Functions
-
-### Grammar
+## Grammar
 Here is the [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
 
 ## Examples
-#### Numeric expression
+### Numeric expression
 Any text entry box in VStar that accepts a numeric value can instead receive a numeric VeLa expression.
 
 Expressions such as `2457529.5-365.25*5` or `today()-365.25*5` could be used as the minimum JD when loading a dataset from AID.
 
 Note that localised real numbers can be used in VeLa, so that if the decimal point in the current locale is a comma, this can be used instead of `.`, e.g. `4,2` vs `4.2`.
 
-#### Observation filter expression
+### Observation filter expression
 ~~~
 (obscode in ["CTIA" "SAH"] and band = "Johnson V" and uncertainty <= 0.01) 
 OR 
@@ -234,7 +243,7 @@ These expressions may also be used in the Observation List to restrict the set o
 
 In addition, observation source dialogs allow a VeLa expression to be used to filter observations as they are loaded, rather than afterwards.
 
-#### Model function
+### Model function
 Applying *DCDFT with Period Range*  to the eta Aql filtered observations above with a period range of 1 to 10 and a resolution of 0.01 will yield a period search top hit of 7.18.
 
 This function defines a Fourier model obtained from a fundamental frequency of ~0.1393 (a period of 7.18) and two harmonics:  
@@ -247,11 +256,11 @@ f(t:real) : real {
 }
 ~~~
 
-#### VeLa Observation Transformation Plugin
+### VeLa Observation Transformation Plugin
 
 The VeLa observation transformation plugin requires a function to be defined to determine what transformation to apply to each observation.
 
-#### Create a Scatter Plot via Scripting API `scatter` function
+### Create a Scatter Plot via Scripting API `scatter` function
 Here is an example of how to use the `scatter` API function with VeLa:
 ~~~
 # This is a comment.
@@ -283,6 +292,7 @@ map(fact [1 2 3 4 5 6 7 8 9 10])
 pi
 e
 ~~~
+
 ## Intrinsic functions
 A range of in-built functions are available in VeLa and categorised below.
 
