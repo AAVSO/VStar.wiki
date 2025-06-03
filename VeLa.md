@@ -1,5 +1,9 @@
 <a href="https://en.wikipedia.org/wiki/Vela_Pulsar#/media/File:Vela_Pulsar_jet.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Vela_Pulsar_jet.jpg" height="100" width="
 100" align="right"/></a>
+
+* [Introduction](#introduction)
+* [Syntax](#syntax)
+
 ## Introduction
 VeLa (**V**Star **e**xpression **La**nguage) is a general purpose programming language that, within VStar, can be used to:
 * specify a numeric expression wherever a number can be used as input;
