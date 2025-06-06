@@ -120,6 +120,7 @@ VeLa supports values of the following types, with examples:
 * string (e.g. `"42"`)
 * list (e.g. `[41 42 43]`)
   * note the absence of commas between list elements
+  * lists are heterogenous, i.e. each element may be of any type
 * function, e.g.
   * `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
     * `λ(n:integer) : integer { n^3 } (3))`
