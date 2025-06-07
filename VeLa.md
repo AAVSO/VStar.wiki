@@ -105,8 +105,8 @@ Their higher-order nature means that functions are also expressions, so can be b
 
 This example defines a multiplication function which is used by the function `n!` to compute factorial by reducing a sequence from `1` to `n`:
 ~~~
-mul(n:integer m:integer):integer{n*m}
-n!(n:integer):integer{reduce(mul seq(1 n 1) 1)}
+mul(n:integer m:integer) : integer {n*m}
+n!(n:integer) : integer { reduce(mul seq(1 n 1) 1) }
 ~~~
 e.g.
 ~~~
