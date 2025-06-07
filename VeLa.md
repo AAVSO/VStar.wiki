@@ -3,11 +3,11 @@
 
 * [Introduction](#introduction)
 * [Sequences](#sequences)
+* [Types](#types)
+* [Expressions](#expressions)
 * [Bindings](#bindings)
 * [Functions](#functions)
 * [Names](#names)
-* [Types](#types)
-* [Expressions](#expressions)
 * [Selection](#selection)
 * [Iteration](#iteration)
 * [Grammar](#grammar)
