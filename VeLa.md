@@ -103,6 +103,17 @@ Invalid parameters for function "F":
 ~~~
 Their higher-order nature means that functions are also expressions, so can be bound to variables or named constants, passed as function parameters, and returned from functions, i.e. they are higher-order functions (HOFs).
 
+This example defines a multiplication function which is used by the function `n!` to compute factorial by reducing a sequence from `1` to `n`:
+~~~
+mul(n:integer m:integer):integer{n*m}
+n!(n:integer):integer{reduce(mul seq(1 n 1) 1)}
+~~~
+e.g.
+~~~
+n!(10)
+3628800
+~~~
+
 An anonymous function can be introduced with the `function` keyword or the `λ` (lambda symbol), e.g.
 ~~~
 find(λ(n:integer):boolean{n > 10} [4 6 10 21 8 42])
@@ -110,21 +121,26 @@ find(λ(n:integer):boolean{n > 10} [4 6 10 21 8 42])
 This returns `3`, the index of `21` in the list to which the `find` function applies an anonymous function that takes an integer and returns true if that number is greater is `10`, terminating the execution of `find`.
  
 ## Names
-Variable, constant, function, and parameter names must start with an alphabetic character (letter) or underscore and can be followed by multiple letters, underscores, digits, and the symbols: `? ! & % # $`.
+Variable, constant, function, and parameter names must start with a underscore, letter, or Unicode character in the range hexadecimal 80 to FFFF, and can be followed by multiple letters, underscores, digits, symbols (`? ! & % # $`) or Unicode characters in the range hexadecimal 80 to FFFF.
+
+For example, here is a named constant with the name ⭕:
+~~~
+⭕ is "red circle (i.e. ⭕)"
+~~~
 
 ## Types
 VeLa supports values of the following types, with examples:
 * integer, e.g. `42`, `-42`
 * real, e.g. `4.2`, `0.42e1`
 * boolean, `true` or `false`
-* string, e.g. `"42"`, `(∃x)P(x)`, 
-* list
-  * e.g. `[41 42 43]`, `[1 2 "many"]`, `[2 3 5 λ]`, `[✊ ✋ ✅ ❓]`
-    * note the absence of commas between list elements
-    * lists are heterogenous, i.e. each element may be of any type
+* string, e.g. `"42"`, `(∃x)P(x)`  
 * function
   * e.g. `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
     * `λ(n:integer) : integer { n^3 } (3))`
+* list
+  * e.g. `[41 42 43]`, `[1 2 "many"]`, `[2 3 5 λ(x:integer):integer{x*x}]`, `[1 "✊" "✋" "✅" "❓" 6]`
+    * note the absence of commas between list elements
+    * lists are heterogenous, i.e. each element may be of any type
 
 There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot currently be used explicitly in VeLa code, but that may change in future (see https://github.com/AAVSO/VStar/issues/199).
 
