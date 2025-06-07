@@ -142,7 +142,7 @@ This returns `3`, the index of `21` in the list to which the `find` function app
 ## Names
 Variable, constant, function, and parameter names must start with a underscore, letter, or Unicode character in the range hexadecimal 80 to FFFF, and can be followed by multiple letters, underscores, digits, symbols (`? ! & % # $`) or Unicode characters in the range hexadecimal 80 to FFFF. [Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters) can be copied and pasted into VeLa code, as shown in this and other sections.
 
-For example, here is a named constant with the name ⭕:
+For example, here is a named constant called "⭕":
 ~~~
 ⭕ is "red circle (i.e. ⭕)"
 ~~~
