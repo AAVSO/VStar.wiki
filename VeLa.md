@@ -40,12 +40,31 @@ VeLa is a simple functional language with:
 
 VeLa is an interpreted, dynamically typed, domain specific language primarily intended for use within VStar.
 
-Many other languages are too verbose or too weakly typed for the intended purpose or for the developer's taste. The main disadvantage of VeLa is that it is not an existing language that is widely known, used and documented. A significant advantage is control over evolution, implementation, and integration with VStar.
+Some other languages are too verbose or too weakly typed for the intended purpose or for the developer's taste. A disadvantage of VeLa is that it is not an existing, well-known language. An advantage is control over evolution, implementation, and integration with VStar.
 
 VeLa code is translated from text into a more efficient internal representation before execution.
 
 ## Sequences
-A VeLa program consists of a sequence of variable and named constant bindings, function definitions and expressions.
+A VeLa program is sequence of expressions and named bindings (variable, constant, function).
+
+## Types
+VeLa supports values of the following types, with examples:
+* integer, e.g. `42`, `-42`
+* real, e.g. `4.2`, `0.42e1`
+* boolean, `true` or `false`
+* string, e.g. `"42"`, `(∃x)P(x)`  
+* function
+  * e.g. `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
+    * `λ(n:integer) : integer { n^3 } (3))`
+* list
+  * e.g. `[41 42 43]`, `[1 2 "many"]`, `[2 3 5 λ(x:integer):integer{x*x}]`, `[1 "✊" "✋" "✅" "❓" 6]`
+    * note the absence of commas between list elements
+    * lists are heterogenous, i.e. each element may be of any type
+
+There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot currently be used explicitly in VeLa code, but that may change in future (see https://github.com/AAVSO/VStar/issues/199).
+
+## Expressions
+VeLa expressions consist of values of these types combined in various ways using functions, selection, and iteration constructs.
 
 ## Bindings
 A binding creates a variable, e.g.
@@ -127,25 +146,6 @@ For example, here is a named constant with the name ⭕:
 ~~~
 ⭕ is "red circle (i.e. ⭕)"
 ~~~
-
-## Types
-VeLa supports values of the following types, with examples:
-* integer, e.g. `42`, `-42`
-* real, e.g. `4.2`, `0.42e1`
-* boolean, `true` or `false`
-* string, e.g. `"42"`, `(∃x)P(x)`  
-* function
-  * e.g. `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
-    * `λ(n:integer) : integer { n^3 } (3))`
-* list
-  * e.g. `[41 42 43]`, `[1 2 "many"]`, `[2 3 5 λ(x:integer):integer{x*x}]`, `[1 "✊" "✋" "✅" "❓" 6]`
-    * note the absence of commas between list elements
-    * lists are heterogenous, i.e. each element may be of any type
-
-There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot currently be used explicitly in VeLa code, but that may change in future (see https://github.com/AAVSO/VStar/issues/199).
-
-## Expressions
-VeLa expressions consist of values of these types combined in various ways using functions, selection, and iteration constructs.
 
 ## Selection
 `if` and `when` constructs allow choices to be made, different branches of code to be taken or expressions evaluated.
