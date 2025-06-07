@@ -140,7 +140,7 @@ find(λ(n:integer):boolean{n > 10} [4 6 10 21 8 42])
 This returns `3`, the index of `21` in the list to which the `find` function applies an anonymous function that takes an integer and returns true if that number is greater is `10`, terminating the execution of `find`.
  
 ## Names
-Variable, constant, function, and parameter names must start with a underscore, letter, or Unicode character in the range hexadecimal 80 to FFFF, and can be followed by multiple letters, underscores, digits, symbols (`? ! & % # $`) or Unicode characters in the range hexadecimal 80 to FFFF. [Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters) can be copied and pasted.
+Variable, constant, function, and parameter names must start with a underscore, letter, or Unicode character in the range hexadecimal 80 to FFFF, and can be followed by multiple letters, underscores, digits, symbols (`? ! & % # $`) or Unicode characters in the range hexadecimal 80 to FFFF. [Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters) can be copied and pasted into VeLa code, as shown in this and other sections.
 
 For example, here is a named constant with the name ⭕:
 ~~~
