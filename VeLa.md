@@ -12,6 +12,11 @@
 * [Iteration](#iteration)
 * [Grammar](#grammar)
 * [Examples](#examples)
+  * [Numeric expression](#numeric-expression)
+  * [Observation filter expression](#observation-filter-expression)
+  * [Model function](#model-function)
+  * [VeLa use in plug-ins](#vela-use-in-plug-ins)
+  * [Create a Scatter Plot via Scripting API `scatter` function](#create-a-scatter-plot-via-scripting-api-scatter-function)
 * [Running VeLa code](#running-vela-code)
 * [Intrinsic named constants](#intrinsic-named-constants)
 * [Intrinsic functions](#intrinsic-functions)
@@ -203,21 +208,25 @@ Running this gives:
 9^3 = 729
 10^3 = 1000
 ~~~
-The same effect could be achieved via the `for` procedure which applies a function (procedure in this case since nothing is returned) on each element of a list, in this case the integer sequence 1..10. The advantage here is that there is no variable increment necessary.
+The same effect could be achieved via the `for` procedure which applies a function (procedure in this case since nothing is returned) to each element of a list, in this case the integer sequence 1..10. The advantage here is that there is no variable increment necessary.
 ~~~
-for(λ(i:integer){
-      println(format("%d^3 = %d" [i i^3]))
-    }
-    seq(1 10 1))
+for(
+  λ(i:integer){
+    println(format("%d^3 = %d" [i i^3]))
+  }
+  seq(1 10 1)
+)
 ~~~
-If a value is returned from the function pass to `for`, the last value returned will be the final output of the `for` function, e.g.
+If a value is returned from the function passed to `for`, the last value returned will be the final output of the `for` function, e.g.
 ~~~
 sum <- 0
-for(λ(i:integer):integer{
-      sum <- sum + i
-      sum
-    }
-    seq(1 100 1))
+for(
+  λ(i:integer):integer{
+    sum <- sum + i
+    sum
+  }
+  seq(1 100 1)
+)
 ~~~
 will return the sum of values from 1 to 100 inclusive:
 ~~~
@@ -228,6 +237,22 @@ This is a little clumsy though, and `reduce` would be a better choice here, e.g.
 reduce(λ(a:integer b:integer):integer{a+b}
        seq(1 100 1)
        0)
+~~~
+Finally, a general purpose `while` construct is not strictly necessary since it could be implemented as a recursive function, e.g. as a procedure called `while_`:
+~~~
+while_(condition:function body:function) {
+  if condition() then { body() while_(condition body) }
+}
+
+condition():boolean { i <= 10 }
+
+body() { 
+  println(format("%d^3 = %d" [i i^3]))
+  i <- i+1
+}
+
+i <- 1
+while_(condition body)
 ~~~ 
 
 ## Grammar
@@ -274,9 +299,11 @@ f(t:real) : real {
 }
 ~~~
 
-### VeLa Observation Transformation Plugin
-
-The VeLa observation transformation plugin requires a function to be defined to determine what transformation to apply to each observation.
+### VeLa use in plug-ins
+VeLa is used in conjunction with some plug-ins, for example:
+* The VeLa observation transformation plugin requires a function to be defined to determine what transformation to apply to each observation.
+* VeLa model functions are used in the VeLa model creator and VeLa observation source plug-ins.
+* VeLa filters can be used to subset the observations loaded from an observation source.
 
 ### Create a Scatter Plot via Scripting API `scatter` function
 Here is an example of how to use the `scatter` API function with VeLa:
