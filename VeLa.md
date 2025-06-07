@@ -253,7 +253,8 @@ body() {
 
 i <- 1
 while_(condition body)
-~~~ 
+~~~
+But see also https://github.com/AAVSO/VStar/issues/364 for why this is not yet possible in VeLa.
 
 ## Grammar
 Here is the full [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
