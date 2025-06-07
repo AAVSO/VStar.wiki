@@ -114,15 +114,16 @@ Variable, constant, function, and parameter names must start with an alphabetic 
 
 ## Types
 VeLa supports values of the following types, with examples:
-* integer (e.g. `42`)
-* real (e.g. `4.2`)
-* boolean (`true` or `false`)
-* string (e.g. `"42"`)
-* list (e.g. `[41 42 43]`)
-  * note the absence of commas between list elements
-  * lists are heterogenous, i.e. each element may be of any type
-* function, e.g.
-  * `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
+* integer, e.g. `42`, `-42`
+* real, e.g. `4.2`, `0.42e1`
+* boolean, `true` or `false`
+* string, e.g. `"42"`, `(∃x)P(x)`, 
+* list
+  * e.g. `[41 42 43]`, `[1 2 "many"]`, `[2 3 5 λ]`, `[✊ ✋ ✅ ❓]`
+    * note the absence of commas between list elements
+    * lists are heterogenous, i.e. each element may be of any type
+* function
+  * e.g. `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
     * `λ(n:integer) : integer { n^3 } (3))`
 
 There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot currently be used explicitly in VeLa code, but that may change in future (see https://github.com/AAVSO/VStar/issues/199).
