@@ -192,12 +192,12 @@ The `when` statement is a selection construct that checks a series of Boolean ex
 Here is an example of a function that takes a real value, `t`, and uses a `when` expression to return the value of an expression of the form `mt + b` (a linear equation). 
 ~~~
 f(t:real) : real {
-    when
-        t < 2451482.87956 -> -0.056438243321*t + 138360.8422308304
-        t >= 2451482.87956 and t < 2451499.19244 -> -0.007211142945*t + 17681.44844775249
-        t >= 2451499.19244 and t < 2451519.71482 -> 0.008330270959*t + -20418.315186923635
-        t >= 2451519.71482 and t < 2451541.82028 -> 0.027192077131*t + -66658.4048747983
-        true  -> 0.038448083037*t + -94252.97408292542
+  when
+    t < 2451482.87956 -> -0.056438243321*t + 138360.8422308304
+    t >= 2451482.87956 and t < 2451499.19244 -> -0.007211142945*t + 17681.44844775249
+    t >= 2451499.19244 and t < 2451519.71482 -> 0.008330270959*t + -20418.315186923635
+    t >= 2451519.71482 and t < 2451541.82028 -> 0.027192077131*t + -66658.4048747983
+    true  -> 0.038448083037*t + -94252.97408292542
 }
 ~~~
 This is similar to the `cond` (_conditional_) construct in the LISP language.
