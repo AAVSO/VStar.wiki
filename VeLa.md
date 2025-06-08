@@ -69,20 +69,25 @@ VeLa supports values of the following types, with examples:
 There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot currently be used explicitly in VeLa code, but that may change in future (see https://github.com/AAVSO/VStar/issues/199).
 
 ## Expressions
-VeLa expressions consist of values of these types combined in various ways using functions, selection, and iteration constructs.
+VeLa expressions consist of values of these types combined in various ways using operators, functions, selection, and iteration constructs.
 
-## Bindings
-A binding creates a variable, e.g.
-~~~
-x <- 42
-~~~
-or a named constant:
-~~~
-x is 42
-~~~
-that takes on the type of the first value it is bound to. In these examples, the type is `integer`.
-
-A named constant binding cannot be changed. The type of a variable binding cannot be changed and should be preferred unless variability is actually required.
+## Operators
+* integer and real number operators: `+` `-` `*` `/` `^``
+  * The first four correspond to the familiar ones: addition, subtraction, multiplication, division
+  * The last is exponentiation, e.g. `2^3` which is `8`.
+* string operators: `+` `in`
+  * An example of `in` is: `"42" in "the meaning of life is 42"`, which will return `true`
+* logical operators: `not`, `and`, `or`
+* relational operators: `= <> > < >= <=`
+* list operators: `in` `+` `-` `*` `/` `^`
+  * An example of `in` is: `"42" in "the_meaning_of_life is 42"`, which will return `true`.
+  * `+` `-` `*` `/` `^` can be applied to lists or to a scalar and a list, e.g.
+    * `[1 2 3] + [4 5 6]` gives `[5 7 9]`
+    * `2 * [4 5 6]` or `[4 5 6] * 2` gives `[8 10 12]`
+    * `"a " + ["cube" "sphere" "cylinder"]` gives `["a cube" "a sphere" "a cylinder"]`
+* approximately equal to: `=~`
+  * for use with regular expressions (Java syntax, see [Summary of regular-expression constructs](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html))
+  * e.g. "12abc45" =~ "^\d+\w+\d+$" will return `true`
 
 ## Functions
 A function starts with a name, followed by zero or more typed parameters, between parentheses, separated by spaces, and then an optional return type. The body of the function comes next. The function can be preceded by a help comment that can later be accessed via the `help` function, e.g. `help(find)`. The last expression computed is returned as the value of a function.
@@ -151,6 +156,19 @@ For example, here is a named constant called "⭕":
 ~~~
 ⭕ is "red circle (i.e. ⭕)"
 ~~~
+
+## Bindings
+A binding creates a variable, e.g.
+~~~
+x <- 42
+~~~
+or a named constant:
+~~~
+x is 42
+~~~
+that takes on the type of the first value it is bound to. In these examples, the type is `integer`.
+
+A named constant binding cannot be changed. The type of a variable binding cannot be changed and should be preferred unless variability is actually required.
 
 ## Selection
 `if` and `when` constructs allow choices to be made, different branches of code to be taken or expressions evaluated.
