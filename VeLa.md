@@ -5,6 +5,7 @@
 * [Sequences](#sequences)
 * [Types](#types)
 * [Expressions](#expressions)
+* [Operators](#operators)
 * [Bindings](#bindings)
 * [Functions](#functions)
 * [Names](#names)
