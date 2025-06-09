@@ -57,6 +57,7 @@ A VeLa program is sequence of expressions and named bindings (variable, constant
 VeLa supports values of the following types, with examples:
 * integer, e.g. `42`, `-42`
 * real, e.g. `4.2`, `0.42e1`
+  * Note that localised real numbers can be used in VeLa, so that if the decimal point in the current locale is a comma, this can be used instead of `.`, e.g. `4,2` vs `4.2`.
 * boolean, `true` or `false`
 * string, e.g. `"42"`, `(∃x)P(x)`  
 * function
@@ -283,8 +284,6 @@ Here is the full [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/th
 Any text entry box in VStar that accepts a numeric value can instead receive a numeric VeLa expression.
 
 Expressions such as `2457529.5-365.25*5` or `today()-365.25*5` could be used as the minimum JD when loading a dataset from AID.
-
-Note that localised real numbers can be used in VeLa, so that if the decimal point in the current locale is a comma, this can be used instead of `.`, e.g. `4,2` vs `4.2`.
 
 ### Observation filter expression
 ~~~
