@@ -74,7 +74,7 @@ There is also a special type called `any` which is a placeholder for one or more
 VeLa expressions consist of values of these types combined in various ways using operators, functions, selection, and iteration constructs.
 
 ## Operators
-* integer and real number operators: `+` `-` `*` `/` `^``
+* integer and real number operators: `+` `-` `*` `/` `^`
   * The first four correspond to the familiar ones: addition, subtraction, multiplication, division
   * The last is exponentiation, e.g. `2^3` which is `8`.
 * string operators: `+` `in`
