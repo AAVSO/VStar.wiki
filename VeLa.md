@@ -29,6 +29,8 @@ VeLa (**V**Star **e**xpression **La**nguage) is a general purpose programming la
 * specify model functions;
 * transform observations.
 
+For examples of how VeLa is used in VStar, see [Contextual examples](#contextual-examples).
+
 VeLa is a simple functional language with:
 * integer, real, string, boolean, list, function types
 * variables that take on the type of the value to which they are first bound via the `<-` (assignment) operator (e.g. `n <- 1`)
