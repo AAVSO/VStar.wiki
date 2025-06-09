@@ -16,7 +16,7 @@
   * [Numeric expression in text entry](#numeric-expression-in-text-entry)
   * [Observation filter expression](#observation-filter-expression)
   * [Model function](#model-function)
-  * [VeLa in plug-ins](#vela-use-in-plug-ins)
+  * [VeLa in plug-ins](#vela-in-plug-ins)
   * [Scatter Plot via Scripting API `scatter` function](#create-a-scatter-plot-via-scripting-api-scatter-function)
 * [Running VeLa code](#running-vela-code)
 * [Intrinsic named constants](#intrinsic-named-constants)
