@@ -326,6 +326,8 @@ VeLa is used in conjunction with some plug-ins, for example:
 * VeLa model functions are used in the VeLa model creator and VeLa observation source plug-ins.
 * VeLa filters can be used to subset the observations loaded from an observation source.
 
+See [VStar Plug-in Details](https://github.com/AAVSO/VStar/wiki/VStar-Plug%E2%80%90in-Details) for more.
+
 ### Scatter Plot via Scripting API `scatter` function
 Here is an example of how to use the `scatter` API function with VeLa:
 ~~~
