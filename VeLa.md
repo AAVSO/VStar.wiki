@@ -13,11 +13,11 @@
 * [Iteration](#iteration)
 * [Grammar](#grammar)
 * [Examples](#examples)
-  * [Numeric expression](#numeric-expression)
+  * [Numeric expression in text entry](#numeric-expression-in-text-entry)
   * [Observation filter expression](#observation-filter-expression)
   * [Model function](#model-function)
-  * [VeLa use in plug-ins](#vela-use-in-plug-ins)
-  * [Create a Scatter Plot via Scripting API `scatter` function](#create-a-scatter-plot-via-scripting-api-scatter-function)
+  * [VeLa in plug-ins](#vela-use-in-plug-ins)
+  * [Scatter Plot via Scripting API `scatter` function](#create-a-scatter-plot-via-scripting-api-scatter-function)
 * [Running VeLa code](#running-vela-code)
 * [Intrinsic named constants](#intrinsic-named-constants)
 * [Intrinsic functions](#intrinsic-functions)
@@ -279,7 +279,7 @@ But see also https://github.com/AAVSO/VStar/issues/364 for why this is not yet p
 Here is the full [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
 
 ## Examples
-### Numeric expression
+### Numeric expression in text entry
 Any text entry box in VStar that accepts a numeric value can instead receive a numeric VeLa expression.
 
 Expressions such as `2457529.5-365.25*5` or `today()-365.25*5` could be used as the minimum JD when loading a dataset from AID.
@@ -319,13 +319,13 @@ f(t:real) : real {
 }
 ~~~
 
-### VeLa use in plug-ins
+### VeLa in plug-ins
 VeLa is used in conjunction with some plug-ins, for example:
 * The VeLa observation transformation plugin requires a function to be defined to determine what transformation to apply to each observation.
 * VeLa model functions are used in the VeLa model creator and VeLa observation source plug-ins.
 * VeLa filters can be used to subset the observations loaded from an observation source.
 
-### Create a Scatter Plot via Scripting API `scatter` function
+### Scatter Plot via Scripting API `scatter` function
 Here is an example of how to use the `scatter` API function with VeLa:
 ~~~
 # This is a comment.
