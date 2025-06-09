@@ -12,7 +12,7 @@
 * [Selection](#selection)
 * [Iteration](#iteration)
 * [Grammar](#grammar)
-* [Examples](#examples)
+* [Contextual examples](#contextual-examples)
   * [Numeric expression in text entry](#numeric-expression-in-text-entry)
   * [Observation filter expression](#observation-filter-expression)
   * [Model function](#model-function)
@@ -278,7 +278,7 @@ But see also https://github.com/AAVSO/VStar/issues/364 for why this is not yet p
 ## Grammar
 Here is the full [VeLa grammar](https://sourceforge.net/p/vstar/wiki/_discuss/thread/3891cee4/9016/attachment/VeLa.g4.pdf) (PDF).
 
-## Examples
+## Contextual examples
 ### Numeric expression in text entry
 Any text entry box in VStar that accepts a numeric value can instead receive a numeric VeLa expression.
 
