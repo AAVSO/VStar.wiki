@@ -379,7 +379,11 @@ Returns a single character string given an ordinal value.
 
 The next section summarises the available functions but `help` can be used to find more information in some cases.
 
-The function `intrinsics` can be used to get a complete list of available intrinsic vs user-defined) VeLa functions.
+The function `intrinsics` can be used to get a complete list of available intrinsic (vs user-defined) VeLa functions. This code with output one function per line:
+~~~
+for(function(s:string){println(s)}
+    intrinsics())
+~~~
 
 #### General
 ~~~
