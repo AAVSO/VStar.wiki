@@ -2,8 +2,8 @@
 100" align="right"/></a>
 
 * [Introduction](#introduction)
-* [Sequences](#sequences)
 * [Types](#types)
+* [Sequences](#sequences)
 * [Expressions](#expressions)
 * [Operators](#operators)
 * [Bindings](#bindings)
@@ -52,12 +52,10 @@ Some other languages are too verbose or too weakly typed for the intended purpos
 
 VeLa code is translated from text into a more efficient internal representation before execution.
 
-## Sequences
-A VeLa program is sequence of expressions and named bindings (variable, constant, function).
-
 ## Types
 VeLa supports values of the following types, with examples:
 * integer, e.g. `42`, `-42`
+  * Integer values are signed 64-bit (long) numbers
 * real, e.g. `4.2`, `0.42e1`
   * Note that localised real numbers can be used in VeLa, so that if the decimal point in the current locale is a comma, this can be used instead of `.`, e.g. `4,2` vs `4.2`.
 * boolean, `true` or `false`
@@ -70,7 +68,10 @@ VeLa supports values of the following types, with examples:
     * note the absence of commas between list elements
     * lists are heterogenous, i.e. each element may be of any type
 
-There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions which can either take one or more values of any type or are overloaded on multiple types, e.g. `append(`_list_ `any )` where values of any type can be appended to a list. This type cannot currently be used explicitly in VeLa code, but that may change in future (see https://github.com/AAVSO/VStar/issues/199).
+There is also a special type called `any` which is a placeholder for one or more values of any type. Its use is restricted to a small number of functions (`help`, `print`, `println` at time of writing) which can take one or more values of any type. See also https://github.com/AAVSO/VStar/issues/199. A small number of intrinsic functions also take parameters or return values of type `object`. Neither `object` nor `any` should be considered to be first class types in the language, neither may currently be used explicitly in VeLa code, and one or both may be deprecated in the future.
+
+## Sequences
+A VeLa program is sequence of expressions and named bindings (variable, constant, function).
 
 ## Expressions
 VeLa expressions consist of values of these types combined in various ways using operators, functions, selection, and iteration constructs.
@@ -384,6 +385,11 @@ The function `intrinsics` can be used to get a complete list of available intrin
 for(function(s:string){println(s)}
     intrinsics())
 ~~~
+or more simply:
+~~~
+for(println intrinsics())
+~~~
+
 ### Function list
 ~~~
 ABS(INTEGER) : INTEGER
