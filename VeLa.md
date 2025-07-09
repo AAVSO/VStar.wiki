@@ -52,6 +52,8 @@ Some other languages are too verbose or too weakly typed for the intended purpos
 
 VeLa code is translated from text into a more efficient internal representation before execution.
 
+This document corresponds to the VeLa language for the latest official release of VStar.
+
 ## Types
 VeLa supports values of the following types, with examples:
 * integer, e.g. `42`, `-42`
