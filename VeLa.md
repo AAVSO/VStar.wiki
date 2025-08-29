@@ -63,8 +63,10 @@ VeLa supports values of the following types, with examples:
 * boolean, `true` or `false`
 * string, e.g. `"42"`, `"(∃x)P(x)"`  
 * function
-  * e.g. `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
+  * e.g. two anonymous (unnamed) function expressions that when applied to `3` yield `3^3` or `27`:
+    * `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
     * `λ(n:integer) : integer { n^3 } (3))`
+  * see also the `Functions` section below
 * list
   * e.g. `[41 42 43]`, `[1 2 "many"]`, `[2 3 5 λ(x:integer):integer{x*x}]`, `[1 "✊" "✋" "✅" "❓" 6]`
     * note the absence of commas between list elements
