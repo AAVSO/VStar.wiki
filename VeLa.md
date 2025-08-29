@@ -99,7 +99,7 @@ VeLa expressions consist of values of these types combined in various ways using
   * e.g. `"12abc45" =~ "^\d+\w+\d+$"` will return `true`
 
 ## Functions
-A function starts with a name, followed by zero or more typed parameters, between parentheses, separated by spaces, and then an optional return type. The body of the function comes next. The function can be preceded by a help comment that can later be accessed via the `help` function, e.g. `help(find)`. The last expression computed is returned as the value of a function.
+A named function starts with an identifier, followed by zero or more typed parameters, between parentheses, separated by spaces, and then an optional return type. The body of the function comes next. The function can be preceded by a help comment that can later be accessed via the `help` function, e.g. `help(find)`. The last expression computed is returned as the value of a function.
 
 This dry, abstract description is best illustrated by an example:
 ~~~
@@ -152,7 +152,7 @@ n!(10)
 3628800
 ~~~
 
-An anonymous function can be introduced with the `function` keyword or the `λ` (lambda symbol), e.g.
+An anonymous function can be introduced with the `function` keyword or the `λ` (lambda) symbol, e.g.
 ~~~
 find(λ(n:integer):boolean{n > 10} [4 6 10 21 8 42])
 ~~~
