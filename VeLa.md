@@ -61,7 +61,7 @@ VeLa supports values of the following types, with examples:
 * real, e.g. `4.2`, `0.42e1`
   * Note that localised real numbers can be used in VeLa, so that if the decimal point in the current locale is a comma, this can be used instead of `.`, e.g. `4,2` vs `4.2`.
 * boolean, `true` or `false`
-* string, e.g. `"42"`, `(∃x)P(x)`  
+* string, e.g. `"42"`, `"(∃x)P(x)"`  
 * function
   * e.g. `function(n:integer) : integer { n^3 } (3)`, or with `λ` or `Λ`:
     * `λ(n:integer) : integer { n^3 } (3))`
