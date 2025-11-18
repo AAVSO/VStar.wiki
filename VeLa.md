@@ -97,6 +97,7 @@ VeLa expressions consist of values of these types combined in various ways using
 * approximately equal to: `=~`
   * for use with regular expressions (Java syntax, see [Summary of regular-expression constructs](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html))
   * e.g. `"12abc45" =~ "^\d+\w+\d+$"` will return `true`
+* Parentheses force the order of evaluation to change, e.g. `(1+2)*3` is `9` vs `1+2*3` which is 7.
 
 ## Functions
 A named function starts with an identifier, followed by zero or more typed parameters, between parentheses, separated by spaces, and then an optional return type. The body of the function comes next. The function can be preceded by a help comment that can later be accessed via the `help` function, e.g. `help(find)`. The last expression computed is returned as the value of a function.
