@@ -6,6 +6,14 @@ Description: Allows the magnitude baseline of a set of observations to be shifte
 
 Author: David Benn
 
+### Magnitude and Time Shifter
+
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/Magnitude%20and%20Time%20Shifter%20Plug-In.pdf)
+
+Description: Allows the time and/or magnitude of a set of observations to be shifted by a specified amount. This action can be undone and re-applied via the `Edit` menu.
+
+Author: David Benn
+
 ### VeLa Observation Transformer
 [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VeLa%20Observation%20Transformer%20Plug-In.pdf)
 
@@ -22,12 +30,3 @@ do():list {
 Observation variables such as `magnitude`, `error`, `observer_code`, and `band` are available for use by code in the `do()` function, as is the case for VeLa filters. 
 
 Author: David Benn
-<!--
-### Magnitude and Time Shifter
-
-[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/Magnitude%20and%20Time%20Shifter%20Plug-In.pdf)
-
-Description: Allows the time and/or magnitude of a set of observations to be shifted by a specified amount. This action can be undone and re-applied via the `Edit` menu.
-
-Author: David Benn
--->
