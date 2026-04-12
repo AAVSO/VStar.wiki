@@ -17,6 +17,7 @@ do(mag:ℝ err:ℝ):list {
 }
 ~~~
 The transformer is accessed via the VeLa Observation Transformer item in the Tools menu:
+
 <img width="600" alt="VeLaObsTransformer" src="https://github.com/user-attachments/assets/16697014-d9e4-481b-92d2-8d51e9683733" />
 
 The `Run` button can be used to test the function, e.g. by first entering `do(5.3 2)` after the function. The OK button applies the function to the series selected before the dialog box above opens.
