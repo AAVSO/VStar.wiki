@@ -10,7 +10,7 @@ Author: David Benn
 <!--
 [Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/Magnitude%20Baseline%20Shifter%20Plug-In.pdf)
 -->
-Description: Allows the magnitude and error of a set of observations to be modified via a VeLa function with this signature: `do(mag:ℝ err:ℝ):list`, where the list contains the modified magnitude and error. This action can be undone and re-applied via the `Edit` menu. A example of a `do` function is (slightly contrived: multiplying the magnitude by 10):
+Description: Allows the magnitude and error of a set of observations to be modified via a VeLa function with this signature: `do(mag:ℝ err:ℝ):list`, where the list contains the modified magnitude and error. This action can be undone and re-applied via the `Edit` menu. Here is an example of a `do` function (slightly contrived: multiplying the magnitude by 10):
 ~~~
 do(mag:ℝ err:ℝ):list {
   [ mag*10 err]
