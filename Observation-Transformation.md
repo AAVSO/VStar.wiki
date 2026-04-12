@@ -7,7 +7,7 @@ Description: Allows the magnitude baseline of a set of observations to be shifte
 Author: David Benn
 
 ### VeLa Observation Transformer
-[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VeLa%Observation%Transformer%Plug-In.pdf)
+[Documentation](https://github.com/AAVSO/VStar/blob/master/plugin/doc/VeLa%20Observation%20Transformer%20Plug-In.pdf)
 
 Description: Allows the magnitude and error of a set of observations to be modified via a VeLa function with this signature: `do(mag:ℝ err:ℝ):list`, where the list contains the modified magnitude and error. This action can be undone and re-applied via the `Edit` menu. Here is an example of a `do` function (slightly contrived: multiplying the magnitude by 10):
 ~~~
