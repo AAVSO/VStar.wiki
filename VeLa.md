@@ -370,7 +370,7 @@ e
 ## Intrinsic functions
 A range of in-built functions are available in VeLa and categorised below.
 
-The `help` function can be used to find out at least the parameter types and return type of a function. In some cases, a help comment is included, e.g.
+The `help` function takes a function and returns a string (try `help(help)`), and can be used to find out at least the parameter types and return type of a function. In some cases, a help comment is included, e.g.
 ~~~
 help(ord chr)
 ~~~
