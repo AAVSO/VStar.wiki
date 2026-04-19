@@ -387,3 +387,7 @@ The function `intrinsics` can be used to get a complete list of available intrin
 ~~~
 for(println intrinsics())
 ~~~
+To find a specific function, e.g. `toradians`, a filter can be applied:
+~~~
+filter(λ(f:λ):𝔹{"RADIANS" in help(f)} intrinsics())
+~~~
