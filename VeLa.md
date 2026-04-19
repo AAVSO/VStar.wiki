@@ -389,5 +389,15 @@ for(println intrinsics())
 ~~~
 To find a specific function, e.g. `toradians`, a filter can be applied:
 ~~~
-filter(λ(f:λ):𝔹{"RADIANS" in help(f)} intrinsics())
+filter(λ(f:λ):𝔹{"LENGTH" in help(f)} intrinsics())
+~~~
+which gives:
+~~~
+[LENGTH(aList:LIST) : INTEGER LENGTH(STRING) : INTEGER]
+~~~
+or more nicely formatted:
+~~~
+for (println 
+     filter(λ(f:λ):𝔹{"LENGTH" in help(f)}
+            intrinsics()))
 ~~~
