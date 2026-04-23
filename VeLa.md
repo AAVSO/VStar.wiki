@@ -24,7 +24,7 @@
 
 ## Introduction
 VeLa (**V**Star **e**xpression **La**nguage) is a general purpose programming language that, within VStar, can be used to:
-* specify a numeric expression wherever a number can be used as input;
+* provide a numeric expression wherever a number can be used as input;
 * create complex observation filter and search expressions;
 * specify model functions;
 * transform observations.
