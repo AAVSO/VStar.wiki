@@ -402,3 +402,8 @@ for (println
      filter(λ(f:λ):𝔹{"LENGTH" in help(f)}
             intrinsics()))
 ~~~
+to give:
+~~~
+LENGTH(aList:LIST) : INTEGER
+LENGTH(STRING) : INTEGER
+~~~
