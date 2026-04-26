@@ -287,7 +287,7 @@ But see also https://github.com/AAVSO/VStar/issues/364 for why this is not yet p
 ## Grammar
 Here is the full VeLa grammar as:
 - [source](https://github.com/AAVSO/VStar/blob/master/src/org/aavso/tools/vstar/vela/VeLa.g4) (on GitHub)
-- a [railroad diagram](https://github.com/AAVSO/VStar/releases/download/snapshot/VeLa-railroad.pdf) (PDF)
+- a [railroad diagram](https://aavso.github.io/VStar/grammar/VeLa.html)
 
 ## Contextual examples
 ### Numeric expression in text entry
