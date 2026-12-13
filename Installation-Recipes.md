@@ -119,7 +119,7 @@ Further, another Windows specific command-line option (`//restore`) is also desc
 
 ## Plug-ins
 
-The functionality of VStar is extendable with plug-ins. There are plenty of plug-ins available, you can find an instruction on how to use and install plug-ins here: https://aavso.org/vstar-plugin-library
+The functionality of VStar is extendable with plug-ins. There are plenty of plug-ins available, you can find an instruction on how to use and install plug-ins here: https://aavso.github.io/VStar/docs/vstar/release/plugin/
 
 Warning! After installing the new version of VStar, check "Plug-in location base URL" in Preferences. The remote plug-in directory version should be the same as the VStar version. For example, if you use VStar 2.21.3, the URL should point to vstar-plugins-2.21.3.
 

@@ -1,5 +1,5 @@
 # VStar Plug-in Library Context
-[See VStar plug-in library](https://www.aavso.org/vstar-plugin-library) page regarding plug-in background and installation.
+See the [VStar plug-in documentation](https://aavso.github.io/VStar/docs/vstar/release/plugin/) regarding plug-in background, and the Plug-in Manager section of the [VStar User Manual](https://aavso.github.io/VStar/docs/vstar/release/user_manual/VStarUserManual.pdf) regarding installation.
 
 # Current Plug-ins
 Download a [.zip file](https://github.com/AAVSO/VStar/releases/download/2.25.0/vstar-plugins-2.25.0.zip) containing the current complete set.
